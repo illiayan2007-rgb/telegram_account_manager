@@ -1,0 +1,1969 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-08-19",
+  "metadata_source": "Google libphonenumber via python-phonenumbers",
+  "metadata_version": "9.0.37",
+  "country_count": 245,
+  "countries": [
+    {
+      "iso_code": "AU",
+      "name_ru": "Австралия",
+      "label": "🇦🇺 Австралия",
+      "calling_code": "+61",
+      "folder": "AU",
+      "shared_calling_code": true
+    },
+    {
+      "iso_code": "AT",
+      "name_ru": "Австрия",
+      "label": "🇦🇹 Австрия",
+      "calling_code": "+43",
+      "folder": "AT",
+      "shared_calling_code": false
+    },
+    {
+      "iso_code": "AZ",
+      "name_ru": "Азербайджан",
+      "label": "🇦🇿 Азербайджан",
+      "calling_code": "+994",
+      "folder": "AZ",
+      "shared_calling_code": false
+    },
+    {
+      "iso_code": "AX",
+      "name_ru": "Аландские острова",
+      "label": "🇦🇽 Аландские острова",
+      "calling_code": "+358",
+      "folder": "AX",
+      "shared_calling_code": true
+    },
+    {
+      "iso_code": "AL",
+      "name_ru": "Албания",
+      "label": "🇦🇱 Албания",
+      "calling_code": "+355",
+      "folder": "AL",
+      "shared_calling_code": false
+    },
+    {
+      "iso_code": "DZ",
+      "name_ru": "Алжир",
+      "label": "🇩🇿 Алжир",
+      "calling_code": "+213",
+      "folder": "DZ",
+      "shared_calling_code": false
+    },
+    {
+      "iso_code": "AS",
+      "name_ru": "Американское Самоа",
+      "label": "🇦🇸 Американское Самоа",
+      "calling_code": "+1",
+      "folder": "AS",
+      "shared_calling_code": true
+    },
+    {
+      "iso_code": "AO",
+      "name_ru": "Ангола",
+      "label": "🇦🇴 Ангола",
+      "calling_code": "+244",
+      "folder": "AO",
+      "shared_calling_code": false
+    },
+    {
+      "iso_code": "AI",
+      "name_ru": "Ангуила",
+      "label": "🇦🇮 Ангуила",
+      "calling_code": "+1",
+      "folder": "AI",
+      "shared_calling_code": true
+    },
+    {
+      "iso_code": "AD",
+      "name_ru": "Андорра",
+      "label": "🇦🇩 Андорра",
+      "calling_code": "+376",
+      "folder": "AD",
+      "shared_calling_code": false
+    },
+    {
+      "iso_code": "AG",
+      "name_ru": "Антигуа и Барбуда",
+      "label": "🇦🇬 Антигуа и Барбуда",
+      "calling_code": "+1",
+      "folder": "AG",
+      "shared_calling_code": true
+    },
+    {
+      "iso_code": "AR",
+      "name_ru": "Аргентина",
+      "label": "🇦🇷 Аргентина",
+      "calling_code": "+54",
+      "folder": "AR",
+      "shared_calling_code": false
+    },
+    {
+      "iso_code": "AM",
+      "name_ru": "Армения",
+      "label": "🇦🇲 Армения",
+      "calling_code": "+374",
+      "folder": "AM",
+      "shared_calling_code": false
+    },
+    {
+      "iso_code": "AW",
+      "name_ru": "Аруба",
+      "label": "🇦🇼 Аруба",
+      "calling_code": "+297",
+      "folder": "AW",
+      "shared_calling_code": false
+    },
+    {
+      "iso_code": "AF",
+      "name_ru": "Афганистан",
+      "label": "🇦🇫 Афганистан",
+      "calling_code": "+93",
+      "folder": "AF",
+      "shared_calling_code": false
+    },
+    {
+      "iso_code": "BS",
+      "name_ru": "Багамские острова",
+      "label": "🇧🇸 Багамские острова",
+      "calling_code": "+1",
+      "folder": "BS",
+      "shared_calling_code": true
+    },
+    {
+      "iso_code": "BD",
+      "name_ru": "Бангладеш",
+      "label": "🇧🇩 Бангладеш",
+      "calling_code": "+880",
+      "folder": "BD",
+      "shared_calling_code": false
+    },
+    {
+      "iso_code": "BB",
+      "name_ru": "Барбадос",
+      "label": "🇧🇧 Барбадос",
+      "calling_code": "+1",
+      "folder": "BB",
+      "shared_calling_code": true
+    },
+    {
+      "iso_code": "BH",
+      "name_ru": "Бахрейн",
+      "label": "🇧🇭 Бахрейн",
+      "calling_code": "+973",
+      "folder": "BH",
+      "shared_calling_code": false
+    },
+    {
+      "iso_code": "BY",
+      "name_ru": "Беларусь",
+      "label": "🇧🇾 Беларусь",
+      "calling_code": "+375",
+      "folder": "BY",
+      "shared_calling_code": false
+    },
+    {
+      "iso_code": "BZ",
+      "name_ru": "Белиз",
+      "label": "🇧🇿 Белиз",
+      "calling_code": "+501",
+      "folder": "BZ",
+      "shared_calling_code": false
+    },
+    {
+      "iso_code": "BE",
+      "name_ru": "Бельгия",
+      "label": "🇧🇪 Бельгия",
+      "calling_code": "+32",
+      "folder": "BE",
+      "shared_calling_code": false
+    },
+    {
+      "iso_code": "BJ",
+      "name_ru": "Бенин",
+      "label": "🇧🇯 Бенин",
+      "calling_code": "+229",
+      "folder": "BJ",
+      "shared_calling_code": false
+    },
+    {
+      "iso_code": "BM",
+      "name_ru": "Бермудские острова",
+      "label": "🇧🇲 Бермудские острова",
+      "calling_code": "+1",
+      "folder": "BM",
+      "shared_calling_code": true
+    },
+    {
+      "iso_code": "BG",
+      "name_ru": "Болгария",
+      "label": "🇧🇬 Болгария",
+      "calling_code": "+359",
+      "folder": "BG",
+      "shared_calling_code": false
+    },
+    {
+      "iso_code": "BO",
+      "name_ru": "Боливия",
+      "label": "🇧🇴 Боливия",
+      "calling_code": "+591",
+      "folder": "BO",
+      "shared_calling_code": false
+    },
+    {
+      "iso_code": "BQ",
+      "name_ru": "Бонэйр, Синт-Эстатиус и Саба",
+      "label": "🇧🇶 Бонэйр, Синт-Эстатиус и Саба",
+      "calling_code": "+599",
+      "folder": "BQ",
+      "shared_calling_code": true
+    },
+    {
+      "iso_code": "BA",
+      "name_ru": "Босния и Герцеговина",
+      "label": "🇧🇦 Босния и Герцеговина",
+      "calling_code": "+387",
+      "folder": "BA",
+      "shared_calling_code": false
+    },
+    {
+      "iso_code": "BW",
+      "name_ru": "Ботсвана",
+      "label": "🇧🇼 Ботсвана",
+      "calling_code": "+267",
+      "folder": "BW",
+      "shared_calling_code": false
+    },
+    {
+      "iso_code": "BR",
+      "name_ru": "Бразилия",
+      "label": "🇧🇷 Бразилия",
+      "calling_code": "+55",
+      "folder": "Brazil",
+      "shared_calling_code": false
+    },
+    {
+      "iso_code": "IO",
+      "name_ru": "Британская территория в Индийском океане",
+      "label": "🇮🇴 Британская территория в Индийском океане",
+      "calling_code": "+246",
+      "folder": "IO",
+      "shared_calling_code": false
+    },
+    {
+      "iso_code": "VG",
+      "name_ru": "Британские Виргинские острова",
+      "label": "🇻🇬 Британские Виргинские острова",
+      "calling_code": "+1",
+      "folder": "VG",
+      "shared_calling_code": true
+    },
+    {
+      "iso_code": "BN",
+      "name_ru": "Бруней",
+      "label": "🇧🇳 Бруней",
+      "calling_code": "+673",
+      "folder": "BN",
+      "shared_calling_code": false
+    },
+    {
+      "iso_code": "BF",
+      "name_ru": "Буркина-Фасо",
+      "label": "🇧🇫 Буркина-Фасо",
+      "calling_code": "+226",
+      "folder": "BF",
+      "shared_calling_code": false
+    },
+    {
+      "iso_code": "BI",
+      "name_ru": "Бурунди",
+      "label": "🇧🇮 Бурунди",
+      "calling_code": "+257",
+      "folder": "BI",
+      "shared_calling_code": false
+    },
+    {
+      "iso_code": "BT",
+      "name_ru": "Бутан",
+      "label": "🇧🇹 Бутан",
+      "calling_code": "+975",
+      "folder": "BT",
+      "shared_calling_code": false
+    },
+    {
+      "iso_code": "VU",
+      "name_ru": "Вануату",
+      "label": "🇻🇺 Вануату",
+      "calling_code": "+678",
+      "folder": "VU",
+      "shared_calling_code": false
+    },
+    {
+      "iso_code": "VA",
+      "name_ru": "Ватикан",
+      "label": "🇻🇦 Ватикан",
+      "calling_code": "+39",
+      "folder": "VA",
+      "shared_calling_code": true
+    },
+    {
+      "iso_code": "GB",
+      "name_ru": "Великобритания",
+      "label": "🇬🇧 Великобритания",
+      "calling_code": "+44",
+      "folder": "United_Kingdom",
+      "shared_calling_code": true
+    },
+    {
+      "iso_code": "HU",
+      "name_ru": "Венгрия",
+      "label": "🇭🇺 Венгрия",
+      "calling_code": "+36",
+      "folder": "HU",
+      "shared_calling_code": false
+    },
+    {
+      "iso_code": "VE",
+      "name_ru": "Венесуэла",
+      "label": "🇻🇪 Венесуэла",
+      "calling_code": "+58",
+      "folder": "VE",
+      "shared_calling_code": false
+    },
+    {
+      "iso_code": "VI",
+      "name_ru": "Виргинские острова Соединенных Штатов",
+      "label": "🇻🇮 Виргинские острова Соединенных Штатов",
+      "calling_code": "+1",
+      "folder": "VI",
+      "shared_calling_code": true
+    },
+    {
+      "iso_code": "TL",
+      "name_ru": "Восточный Тимор",
+      "label": "🇹🇱 Восточный Тимор",
+      "calling_code": "+670",
+      "folder": "TL",
+      "shared_calling_code": false
+    },
+    {
+      "iso_code": "VN",
+      "name_ru": "Вьетнам",
+      "label": "🇻🇳 Вьетнам",
+      "calling_code": "+84",
+      "folder": "Vietnam",
+      "shared_calling_code": false
+    },
+    {
+      "iso_code": "GA",
+      "name_ru": "Габон",
+      "label": "🇬🇦 Габон",
+      "calling_code": "+241",
+      "folder": "GA",
+      "shared_calling_code": false
+    },
+    {
+      "iso_code": "HT",
+      "name_ru": "Гаити",
+      "label": "🇭🇹 Гаити",
+      "calling_code": "+509",
+      "folder": "HT",
+      "shared_calling_code": false
+    },
+    {
+      "iso_code": "GY",
+      "name_ru": "Гайана",
+      "label": "🇬🇾 Гайана",
+      "calling_code": "+592",
+      "folder": "GY",
+      "shared_calling_code": false
+    },
+    {
+      "iso_code": "GM",
+      "name_ru": "Гамбия",
+      "label": "🇬🇲 Гамбия",
+      "calling_code": "+220",
+      "folder": "GM",
+      "shared_calling_code": false
+    },
+    {
+      "iso_code": "GH",
+      "name_ru": "Гана",
+      "label": "🇬🇭 Гана",
+      "calling_code": "+233",
+      "folder": "GH",
+      "shared_calling_code": false
+    },
+    {
+      "iso_code": "GP",
+      "name_ru": "Гваделупа",
+      "label": "🇬🇵 Гваделупа",
+      "calling_code": "+590",
+      "folder": "GP",
+      "shared_calling_code": true
+    },
+    {
+      "iso_code": "GT",
+      "name_ru": "Гватемала",
+      "label": "🇬🇹 Гватемала",
+      "calling_code": "+502",
+      "folder": "GT",
+      "shared_calling_code": false
+    },
+    {
+      "iso_code": "GN",
+      "name_ru": "Гвинея",
+      "label": "🇬🇳 Гвинея",
+      "calling_code": "+224",
+      "folder": "GN",
+      "shared_calling_code": false
+    },
+    {
+      "iso_code": "GW",
+      "name_ru": "Гвинея-Бисау",
+      "label": "🇬🇼 Гвинея-Бисау",
+      "calling_code": "+245",
+      "folder": "GW",
+      "shared_calling_code": false
+    },
+    {
+      "iso_code": "DE",
+      "name_ru": "Германия",
+      "label": "🇩🇪 Германия",
+      "calling_code": "+49",
+      "folder": "Germany",
+      "shared_calling_code": false
+    },
+    {
+      "iso_code": "GG",
+      "name_ru": "Гернси",
+      "label": "🇬🇬 Гернси",
+      "calling_code": "+44",
+      "folder": "GG",
+      "shared_calling_code": true
+    },
+    {
+      "iso_code": "GI",
+      "name_ru": "Гибралтар",
+      "label": "🇬🇮 Гибралтар",
+      "calling_code": "+350",
+      "folder": "GI",
+      "shared_calling_code": false
+    },
+    {
+      "iso_code": "HN",
+      "name_ru": "Гондурас",
+      "label": "🇭🇳 Гондурас",
+      "calling_code": "+504",
+      "folder": "HN",
+      "shared_calling_code": false
+    },
+    {
+      "iso_code": "HK",
+      "name_ru": "Гонконг",
+      "label": "🇭🇰 Гонконг",
+      "calling_code": "+852",
+      "folder": "HK",
+      "shared_calling_code": false
+    },
+    {
+      "iso_code": "GD",
+      "name_ru": "Гренада",
+      "label": "🇬🇩 Гренада",
+      "calling_code": "+1",
+      "folder": "GD",
+      "shared_calling_code": true
+    },
+    {
+      "iso_code": "GL",
+      "name_ru": "Гренландия",
+      "label": "🇬🇱 Гренландия",
+      "calling_code": "+299",
+      "folder": "GL",
+      "shared_calling_code": false
+    },
+    {
+      "iso_code": "GR",
+      "name_ru": "Греция",
+      "label": "🇬🇷 Греция",
+      "calling_code": "+30",
+      "folder": "GR",
+      "shared_calling_code": false
+    },
+    {
+      "iso_code": "GE",
+      "name_ru": "Грузия",
+      "label": "🇬🇪 Грузия",
+      "calling_code": "+995",
+      "folder": "GE",
+      "shared_calling_code": false
+    },
+    {
+      "iso_code": "GU",
+      "name_ru": "Гуам",
+      "label": "🇬🇺 Гуам",
+      "calling_code": "+1",
+      "folder": "GU",
+      "shared_calling_code": true
+    },
+    {
+      "iso_code": "DK",
+      "name_ru": "Дания",
+      "label": "🇩🇰 Дания",
+      "calling_code": "+45",
+      "folder": "DK",
+      "shared_calling_code": false
+    },
+    {
+      "iso_code": "CD",
+      "name_ru": "Демократическая Республика Конго",
+      "label": "🇨🇩 Демократическая Республика Конго",
+      "calling_code": "+243",
+      "folder": "CD",
+      "shared_calling_code": false
+    },
+    {
+      "iso_code": "JE",
+      "name_ru": "Джерси",
+      "label": "🇯🇪 Джерси",
+      "calling_code": "+44",
+      "folder": "JE",
+      "shared_calling_code": true
+    },
+    {
+      "iso_code": "DJ",
+      "name_ru": "Джибути",
+      "label": "🇩🇯 Джибути",
+      "calling_code": "+253",
+      "folder": "DJ",
+      "shared_calling_code": false
+    },
+    {
+      "iso_code": "DM",
+      "name_ru": "Доминика",
+      "label": "🇩🇲 Доминика",
+      "calling_code": "+1",
+      "folder": "DM",
+      "shared_calling_code": true
+    },
+    {
+      "iso_code": "DO",
+      "name_ru": "Доминиканская Республика",
+      "label": "🇩🇴 Доминиканская Республика",
+      "calling_code": "+1",
+      "folder": "DO",
+      "shared_calling_code": true
+    },
+    {
+      "iso_code": "EG",
+      "name_ru": "Египт",
+      "label": "🇪🇬 Египт",
+      "calling_code": "+20",
+      "folder": "EG",
+      "shared_calling_code": false
+    },
+    {
+      "iso_code": "ZM",
+      "name_ru": "Замбия",
+      "label": "🇿🇲 Замбия",
+      "calling_code": "+260",
+      "folder": "ZM",
+      "shared_calling_code": false
+    },
+    {
+      "iso_code": "EH",
+      "name_ru": "Западная Сахара",
+      "label": "🇪🇭 Западная Сахара",
+      "calling_code": "+212",
+      "folder": "EH",
+      "shared_calling_code": true
+    },
+    {
+      "iso_code": "CV",
+      "name_ru": "Зеленый Мыс",
+      "label": "🇨🇻 Зеленый Мыс",
+      "calling_code": "+238",
+      "folder": "CV",
+      "shared_calling_code": false
+    },
+    {
+      "iso_code": "ZW",
+      "name_ru": "Зимбабве",
+      "label": "🇿🇼 Зимбабве",
+      "calling_code": "+263",
+      "folder": "ZW",
+      "shared_calling_code": false
+    },
+    {
+      "iso_code": "IL",
+      "name_ru": "Израиль",
+      "label": "🇮🇱 Израиль",
+      "calling_code": "+972",
+      "folder": "IL",
+      "shared_calling_code": false
+    },
+    {
+      "iso_code": "IN",
+      "name_ru": "Индия",
+      "label": "🇮🇳 Индия",
+      "calling_code": "+91",
+      "folder": "IN",
+      "shared_calling_code": false
+    },
+    {
+      "iso_code": "ID",
+      "name_ru": "Индонезия",
+      "label": "🇮🇩 Индонезия",
+      "calling_code": "+62",
+      "folder": "Indonesia",
+      "shared_calling_code": false
+    },
+    {
+      "iso_code": "JO",
+      "name_ru": "Иордания",
+      "label": "🇯🇴 Иордания",
+      "calling_code": "+962",
+      "folder": "JO",
+      "shared_calling_code": false
+    },
+    {
+      "iso_code": "IQ",
+      "name_ru": "Ирак",
+      "label": "🇮🇶 Ирак",
+      "calling_code": "+964",
+      "folder": "IQ",
+      "shared_calling_code": false
+    },
+    {
+      "iso_code": "IR",
+      "name_ru": "Иран",
+      "label": "🇮🇷 Иран",
+      "calling_code": "+98",
+      "folder": "IR",
+      "shared_calling_code": false
+    },
+    {
+      "iso_code": "IE",
+      "name_ru": "Ирландия",
+      "label": "🇮🇪 Ирландия",
+      "calling_code": "+353",
+      "folder": "IE",
+      "shared_calling_code": false
+    },
+    {
+      "iso_code": "IS",
+      "name_ru": "Исландия",
+      "label": "🇮🇸 Исландия",
+      "calling_code": "+354",
+      "folder": "IS",
+      "shared_calling_code": false
+    },
+    {
+      "iso_code": "ES",
+      "name_ru": "Испания",
+      "label": "🇪🇸 Испания",
+      "calling_code": "+34",
+      "folder": "ES",
+      "shared_calling_code": false
+    },
+    {
+      "iso_code": "IT",
+      "name_ru": "Италия",
+      "label": "🇮🇹 Италия",
+      "calling_code": "+39",
+      "folder": "IT",
+      "shared_calling_code": true
+    },
+    {
+      "iso_code": "YE",
+      "name_ru": "Йемен",
+      "label": "🇾🇪 Йемен",
+      "calling_code": "+967",
+      "folder": "YE",
+      "shared_calling_code": false
+    },
+    {
+      "iso_code": "KZ",
+      "name_ru": "Казахстан",
+      "label": "🇰🇿 Казахстан",
+      "calling_code": "+7",
+      "folder": "Kazakhstan",
+      "shared_calling_code": true
+    },
+    {
+      "iso_code": "KY",
+      "name_ru": "Каймановы острова",
+      "label": "🇰🇾 Каймановы острова",
+      "calling_code": "+1",
+      "folder": "KY",
+      "shared_calling_code": true
+    },
+    {
+      "iso_code": "KH",
+      "name_ru": "Камбоджа",
+      "label": "🇰🇭 Камбоджа",
+      "calling_code": "+855",
+      "folder": "KH",
+      "shared_calling_code": false
+    },
+    {
+      "iso_code": "CM",
+      "name_ru": "Камерун",
+      "label": "🇨🇲 Камерун",
+      "calling_code": "+237",
+      "folder": "CM",
+      "shared_calling_code": false
+    },
+    {
+      "iso_code": "CA",
+      "name_ru": "Канада",
+      "label": "🇨🇦 Канада",
+      "calling_code": "+1",
+      "folder": "Canada",
+      "shared_calling_code": true
+    },
+    {
+      "iso_code": "QA",
+      "name_ru": "Катар",
+      "label": "🇶🇦 Катар",
+      "calling_code": "+974",
+      "folder": "QA",
+      "shared_calling_code": false
+    },
+    {
+      "iso_code": "KE",
+      "name_ru": "Кения",
+      "label": "🇰🇪 Кения",
+      "calling_code": "+254",
+      "folder": "KE",
+      "shared_calling_code": false
+    },
+    {
+      "iso_code": "CY",
+      "name_ru": "Кипр",
+      "label": "🇨🇾 Кипр",
+      "calling_code": "+357",
+      "folder": "CY",
+      "shared_calling_code": false
+    },
+    {
+      "iso_code": "KG",
+      "name_ru": "Киргизстан",
+      "label": "🇰🇬 Киргизстан",
+      "calling_code": "+996",
+      "folder": "KG",
+      "shared_calling_code": false
+    },
+    {
+      "iso_code": "KI",
+      "name_ru": "Кирибати",
+      "label": "🇰🇮 Кирибати",
+      "calling_code": "+686",
+      "folder": "KI",
+      "shared_calling_code": false
+    },
+    {
+      "iso_code": "CN",
+      "name_ru": "Китай",
+      "label": "🇨🇳 Китай",
+      "calling_code": "+86",
+      "folder": "CN",
+      "shared_calling_code": false
+    },
+    {
+      "iso_code": "CC",
+      "name_ru": "Кокосовые острова",
+      "label": "🇨🇨 Кокосовые острова",
+      "calling_code": "+61",
+      "folder": "CC",
+      "shared_calling_code": true
+    },
+    {
+      "iso_code": "CO",
+      "name_ru": "Колумбия",
+      "label": "🇨🇴 Колумбия",
+      "calling_code": "+57",
+      "folder": "Colombia",
+      "shared_calling_code": false
+    },
+    {
+      "iso_code": "KM",
+      "name_ru": "Коморос",
+      "label": "🇰🇲 Коморос",
+      "calling_code": "+269",
+      "folder": "KM",
+      "shared_calling_code": false
+    },
+    {
+      "iso_code": "CG",
+      "name_ru": "Конго",
+      "label": "🇨🇬 Конго",
+      "calling_code": "+242",
+      "folder": "CG",
+      "shared_calling_code": false
+    },
+    {
+      "iso_code": "XK",
+      "name_ru": "Косово",
+      "label": "🇽🇰 Косово",
+      "calling_code": "+383",
+      "folder": "XK",
+      "shared_calling_code": false
+    },
+    {
+      "iso_code": "CR",
+      "name_ru": "Коста-Рика",
+      "label": "🇨🇷 Коста-Рика",
+      "calling_code": "+506",
+      "folder": "CR",
+      "shared_calling_code": false
+    },
+    {
+      "iso_code": "CI",
+      "name_ru": "Кот-д'Ивуар",
+      "label": "🇨🇮 Кот-д'Ивуар",
+      "calling_code": "+225",
+      "folder": "CI",
+      "shared_calling_code": false
+    },
+    {
+      "iso_code": "CU",
+      "name_ru": "Куба",
+      "label": "🇨🇺 Куба",
+      "calling_code": "+53",
+      "folder": "CU",
+      "shared_calling_code": false
+    },
+    {
+      "iso_code": "KW",
+      "name_ru": "Кувейт",
+      "label": "🇰🇼 Кувейт",
+      "calling_code": "+965",
+      "folder": "KW",
+      "shared_calling_code": false
+    },
+    {
+      "iso_code": "CW",
+      "name_ru": "Кюрасао",
+      "label": "🇨🇼 Кюрасао",
+      "calling_code": "+599",
+      "folder": "CW",
+      "shared_calling_code": true
+    },
+    {
+      "iso_code": "LA",
+      "name_ru": "Лаос",
+      "label": "🇱🇦 Лаос",
+      "calling_code": "+856",
+      "folder": "LA",
+      "shared_calling_code": false
+    },
+    {
+      "iso_code": "LV",
+      "name_ru": "Латвия",
+      "label": "🇱🇻 Латвия",
+      "calling_code": "+371",
+      "folder": "LV",
+      "shared_calling_code": false
+    },
+    {
+      "iso_code": "LS",
+      "name_ru": "Лесото",
+      "label": "🇱🇸 Лесото",
+      "calling_code": "+266",
+      "folder": "LS",
+      "shared_calling_code": false
+    },
+    {
+      "iso_code": "LR",
+      "name_ru": "Либерия",
+      "label": "🇱🇷 Либерия",
+      "calling_code": "+231",
+      "folder": "LR",
+      "shared_calling_code": false
+    },
+    {
+      "iso_code": "LB",
+      "name_ru": "Ливан",
+      "label": "🇱🇧 Ливан",
+      "calling_code": "+961",
+      "folder": "LB",
+      "shared_calling_code": false
+    },
+    {
+      "iso_code": "LY",
+      "name_ru": "Ливия",
+      "label": "🇱🇾 Ливия",
+      "calling_code": "+218",
+      "folder": "LY",
+      "shared_calling_code": false
+    },
+    {
+      "iso_code": "LT",
+      "name_ru": "Литва",
+      "label": "🇱🇹 Литва",
+      "calling_code": "+370",
+      "folder": "LT",
+      "shared_calling_code": false
+    },
+    {
+      "iso_code": "LI",
+      "name_ru": "Лихтенштейн",
+      "label": "🇱🇮 Лихтенштейн",
+      "calling_code": "+423",
+      "folder": "LI",
+      "shared_calling_code": false
+    },
+    {
+      "iso_code": "LU",
+      "name_ru": "Люксембург",
+      "label": "🇱🇺 Люксембург",
+      "calling_code": "+352",
+      "folder": "LU",
+      "shared_calling_code": false
+    },
+    {
+      "iso_code": "MU",
+      "name_ru": "Маврикий",
+      "label": "🇲🇺 Маврикий",
+      "calling_code": "+230",
+      "folder": "MU",
+      "shared_calling_code": false
+    },
+    {
+      "iso_code": "MR",
+      "name_ru": "Мавритания",
+      "label": "🇲🇷 Мавритания",
+      "calling_code": "+222",
+      "folder": "MR",
+      "shared_calling_code": false
+    },
+    {
+      "iso_code": "MG",
+      "name_ru": "Мадагаскар",
+      "label": "🇲🇬 Мадагаскар",
+      "calling_code": "+261",
+      "folder": "MG",
+      "shared_calling_code": false
+    },
+    {
+      "iso_code": "YT",
+      "name_ru": "Майотте",
+      "label": "🇾🇹 Майотте",
+      "calling_code": "+262",
+      "folder": "YT",
+      "shared_calling_code": true
+    },
+    {
+      "iso_code": "MO",
+      "name_ru": "Макао",
+      "label": "🇲🇴 Макао",
+      "calling_code": "+853",
+      "folder": "MO",
+      "shared_calling_code": false
+    },
+    {
+      "iso_code": "MK",
+      "name_ru": "Македония",
+      "label": "🇲🇰 Македония",
+      "calling_code": "+389",
+      "folder": "MK",
+      "shared_calling_code": false
+    },
+    {
+      "iso_code": "MW",
+      "name_ru": "Малави",
+      "label": "🇲🇼 Малави",
+      "calling_code": "+265",
+      "folder": "MW",
+      "shared_calling_code": false
+    },
+    {
+      "iso_code": "MY",
+      "name_ru": "Малайзия",
+      "label": "🇲🇾 Малайзия",
+      "calling_code": "+60",
+      "folder": "MY",
+      "shared_calling_code": false
+    },
+    {
+      "iso_code": "ML",
+      "name_ru": "Мали",
+      "label": "🇲🇱 Мали",
+      "calling_code": "+223",
+      "folder": "ML",
+      "shared_calling_code": false
+    },
+    {
+      "iso_code": "MV",
+      "name_ru": "Мальдивы",
+      "label": "🇲🇻 Мальдивы",
+      "calling_code": "+960",
+      "folder": "MV",
+      "shared_calling_code": false
+    },
+    {
+      "iso_code": "MT",
+      "name_ru": "Мальта",
+      "label": "🇲🇹 Мальта",
+      "calling_code": "+356",
+      "folder": "MT",
+      "shared_calling_code": false
+    },
+    {
+      "iso_code": "MA",
+      "name_ru": "Марокко",
+      "label": "🇲🇦 Марокко",
+      "calling_code": "+212",
+      "folder": "MA",
+      "shared_calling_code": true
+    },
+    {
+      "iso_code": "MQ",
+      "name_ru": "Мартиника",
+      "label": "🇲🇶 Мартиника",
+      "calling_code": "+596",
+      "folder": "MQ",
+      "shared_calling_code": false
+    },
+    {
+      "iso_code": "MH",
+      "name_ru": "Маршалловы острова",
+      "label": "🇲🇭 Маршалловы острова",
+      "calling_code": "+692",
+      "folder": "MH",
+      "shared_calling_code": false
+    },
+    {
+      "iso_code": "MX",
+      "name_ru": "Мексика",
+      "label": "🇲🇽 Мексика",
+      "calling_code": "+52",
+      "folder": "MX",
+      "shared_calling_code": false
+    },
+    {
+      "iso_code": "FM",
+      "name_ru": "Микронезия",
+      "label": "🇫🇲 Микронезия",
+      "calling_code": "+691",
+      "folder": "FM",
+      "shared_calling_code": false
+    },
+    {
+      "iso_code": "MZ",
+      "name_ru": "Мозамбик",
+      "label": "🇲🇿 Мозамбик",
+      "calling_code": "+258",
+      "folder": "MZ",
+      "shared_calling_code": false
+    },
+    {
+      "iso_code": "MD",
+      "name_ru": "Молдова",
+      "label": "🇲🇩 Молдова",
+      "calling_code": "+373",
+      "folder": "Moldova",
+      "shared_calling_code": false
+    },
+    {
+      "iso_code": "MC",
+      "name_ru": "Монако",
+      "label": "🇲🇨 Монако",
+      "calling_code": "+377",
+      "folder": "MC",
+      "shared_calling_code": false
+    },
+    {
+      "iso_code": "MN",
+      "name_ru": "Монголия",
+      "label": "🇲🇳 Монголия",
+      "calling_code": "+976",
+      "folder": "MN",
+      "shared_calling_code": false
+    },
+    {
+      "iso_code": "MS",
+      "name_ru": "Монтсерат",
+      "label": "🇲🇸 Монтсерат",
+      "calling_code": "+1",
+      "folder": "MS",
+      "shared_calling_code": true
+    },
+    {
+      "iso_code": "MM",
+      "name_ru": "Мьянма",
+      "label": "🇲🇲 Мьянма",
+      "calling_code": "+95",
+      "folder": "MM",
+      "shared_calling_code": false
+    },
+    {
+      "iso_code": "NA",
+      "name_ru": "Намибия",
+      "label": "🇳🇦 Намибия",
+      "calling_code": "+264",
+      "folder": "NA",
+      "shared_calling_code": false
+    },
+    {
+      "iso_code": "NR",
+      "name_ru": "Науру",
+      "label": "🇳🇷 Науру",
+      "calling_code": "+674",
+      "folder": "NR",
+      "shared_calling_code": false
+    },
+    {
+      "iso_code": "NP",
+      "name_ru": "Непал",
+      "label": "🇳🇵 Непал",
+      "calling_code": "+977",
+      "folder": "NP",
+      "shared_calling_code": false
+    },
+    {
+      "iso_code": "NE",
+      "name_ru": "Нигер",
+      "label": "🇳🇪 Нигер",
+      "calling_code": "+227",
+      "folder": "NE",
+      "shared_calling_code": false
+    },
+    {
+      "iso_code": "NG",
+      "name_ru": "Нигерия",
+      "label": "🇳🇬 Нигерия",
+      "calling_code": "+234",
+      "folder": "NG",
+      "shared_calling_code": false
+    },
+    {
+      "iso_code": "NL",
+      "name_ru": "Нидерланды",
+      "label": "🇳🇱 Нидерланды",
+      "calling_code": "+31",
+      "folder": "NL",
+      "shared_calling_code": false
+    },
+    {
+      "iso_code": "NI",
+      "name_ru": "Никарагуа",
+      "label": "🇳🇮 Никарагуа",
+      "calling_code": "+505",
+      "folder": "NI",
+      "shared_calling_code": false
+    },
+    {
+      "iso_code": "NU",
+      "name_ru": "Нию",
+      "label": "🇳🇺 Нию",
+      "calling_code": "+683",
+      "folder": "NU",
+      "shared_calling_code": false
+    },
+    {
+      "iso_code": "NZ",
+      "name_ru": "Новая Зеландия",
+      "label": "🇳🇿 Новая Зеландия",
+      "calling_code": "+64",
+      "folder": "NZ",
+      "shared_calling_code": false
+    },
+    {
+      "iso_code": "NC",
+      "name_ru": "Новая Каледония",
+      "label": "🇳🇨 Новая Каледония",
+      "calling_code": "+687",
+      "folder": "NC",
+      "shared_calling_code": false
+    },
+    {
+      "iso_code": "NO",
+      "name_ru": "Норвегия",
+      "label": "🇳🇴 Норвегия",
+      "calling_code": "+47",
+      "folder": "NO",
+      "shared_calling_code": true
+    },
+    {
+      "iso_code": "AE",
+      "name_ru": "Объединенные Арабские Эмираты",
+      "label": "🇦🇪 Объединенные Арабские Эмираты",
+      "calling_code": "+971",
+      "folder": "AE",
+      "shared_calling_code": false
+    },
+    {
+      "iso_code": "OM",
+      "name_ru": "Оман",
+      "label": "🇴🇲 Оман",
+      "calling_code": "+968",
+      "folder": "OM",
+      "shared_calling_code": false
+    },
+    {
+      "iso_code": "AC",
+      "name_ru": "Остров Вознесения",
+      "label": "🇦🇨 Остров Вознесения",
+      "calling_code": "+247",
+      "folder": "AC",
+      "shared_calling_code": false
+    },
+    {
+      "iso_code": "IM",
+      "name_ru": "Остров Мэн",
+      "label": "🇮🇲 Остров Мэн",
+      "calling_code": "+44",
+      "folder": "IM",
+      "shared_calling_code": true
+    },
+    {
+      "iso_code": "NF",
+      "name_ru": "Остров Норфолк",
+      "label": "🇳🇫 Остров Норфолк",
+      "calling_code": "+672",
+      "folder": "NF",
+      "shared_calling_code": false
+    },
+    {
+      "iso_code": "CX",
+      "name_ru": "Остров Рождества",
+      "label": "🇨🇽 Остров Рождества",
+      "calling_code": "+61",
+      "folder": "CX",
+      "shared_calling_code": true
+    },
+    {
+      "iso_code": "SH",
+      "name_ru": "Остров Святой Елены",
+      "label": "🇸🇭 Остров Святой Елены",
+      "calling_code": "+290",
+      "folder": "SH",
+      "shared_calling_code": true
+    },
+    {
+      "iso_code": "CK",
+      "name_ru": "Острова Кука",
+      "label": "🇨🇰 Острова Кука",
+      "calling_code": "+682",
+      "folder": "CK",
+      "shared_calling_code": false
+    },
+    {
+      "iso_code": "PK",
+      "name_ru": "Пакистан",
+      "label": "🇵🇰 Пакистан",
+      "calling_code": "+92",
+      "folder": "PK",
+      "shared_calling_code": false
+    },
+    {
+      "iso_code": "PW",
+      "name_ru": "Палау",
+      "label": "🇵🇼 Палау",
+      "calling_code": "+680",
+      "folder": "PW",
+      "shared_calling_code": false
+    },
+    {
+      "iso_code": "PS",
+      "name_ru": "Палестина",
+      "label": "🇵🇸 Палестина",
+      "calling_code": "+970",
+      "folder": "PS",
+      "shared_calling_code": false
+    },
+    {
+      "iso_code": "PA",
+      "name_ru": "Панама",
+      "label": "🇵🇦 Панама",
+      "calling_code": "+507",
+      "folder": "PA",
+      "shared_calling_code": false
+    },
+    {
+      "iso_code": "PG",
+      "name_ru": "Папуа - Новая Гвинея",
+      "label": "🇵🇬 Папуа - Новая Гвинея",
+      "calling_code": "+675",
+      "folder": "PG",
+      "shared_calling_code": false
+    },
+    {
+      "iso_code": "PY",
+      "name_ru": "Парагвай",
+      "label": "🇵🇾 Парагвай",
+      "calling_code": "+595",
+      "folder": "PY",
+      "shared_calling_code": false
+    },
+    {
+      "iso_code": "PE",
+      "name_ru": "Перу",
+      "label": "🇵🇪 Перу",
+      "calling_code": "+51",
+      "folder": "PE",
+      "shared_calling_code": false
+    },
+    {
+      "iso_code": "PL",
+      "name_ru": "Польша",
+      "label": "🇵🇱 Польша",
+      "calling_code": "+48",
+      "folder": "Poland",
+      "shared_calling_code": false
+    },
+    {
+      "iso_code": "PT",
+      "name_ru": "Португалия",
+      "label": "🇵🇹 Португалия",
+      "calling_code": "+351",
+      "folder": "PT",
+      "shared_calling_code": false
+    },
+    {
+      "iso_code": "PR",
+      "name_ru": "Пуэрто-Рико",
+      "label": "🇵🇷 Пуэрто-Рико",
+      "calling_code": "+1",
+      "folder": "PR",
+      "shared_calling_code": true
+    },
+    {
+      "iso_code": "RE",
+      "name_ru": "Реюньон",
+      "label": "🇷🇪 Реюньон",
+      "calling_code": "+262",
+      "folder": "RE",
+      "shared_calling_code": true
+    },
+    {
+      "iso_code": "RU",
+      "name_ru": "Россия",
+      "label": "🇷🇺 Россия",
+      "calling_code": "+7",
+      "folder": "Russia",
+      "shared_calling_code": true
+    },
+    {
+      "iso_code": "RW",
+      "name_ru": "Руанда",
+      "label": "🇷🇼 Руанда",
+      "calling_code": "+250",
+      "folder": "RW",
+      "shared_calling_code": false
+    },
+    {
+      "iso_code": "RO",
+      "name_ru": "Румыния",
+      "label": "🇷🇴 Румыния",
+      "calling_code": "+40",
+      "folder": "RO",
+      "shared_calling_code": false
+    },
+    {
+      "iso_code": "SV",
+      "name_ru": "Сальвадор",
+      "label": "🇸🇻 Сальвадор",
+      "calling_code": "+503",
+      "folder": "SV",
+      "shared_calling_code": false
+    },
+    {
+      "iso_code": "WS",
+      "name_ru": "Самоа",
+      "label": "🇼🇸 Самоа",
+      "calling_code": "+685",
+      "folder": "WS",
+      "shared_calling_code": false
+    },
+    {
+      "iso_code": "SM",
+      "name_ru": "Сан-Марино",
+      "label": "🇸🇲 Сан-Марино",
+      "calling_code": "+378",
+      "folder": "SM",
+      "shared_calling_code": false
+    },
+    {
+      "iso_code": "ST",
+      "name_ru": "Сан-Томе и Принсипи",
+      "label": "🇸🇹 Сан-Томе и Принсипи",
+      "calling_code": "+239",
+      "folder": "ST",
+      "shared_calling_code": false
+    },
+    {
+      "iso_code": "SA",
+      "name_ru": "Саудовская Аравия",
+      "label": "🇸🇦 Саудовская Аравия",
+      "calling_code": "+966",
+      "folder": "SA",
+      "shared_calling_code": false
+    },
+    {
+      "iso_code": "SZ",
+      "name_ru": "Свазиленд",
+      "label": "🇸🇿 Свазиленд",
+      "calling_code": "+268",
+      "folder": "SZ",
+      "shared_calling_code": false
+    },
+    {
+      "iso_code": "KP",
+      "name_ru": "Северная Корея",
+      "label": "🇰🇵 Северная Корея",
+      "calling_code": "+850",
+      "folder": "KP",
+      "shared_calling_code": false
+    },
+    {
+      "iso_code": "MP",
+      "name_ru": "Северные Марианские острова",
+      "label": "🇲🇵 Северные Марианские острова",
+      "calling_code": "+1",
+      "folder": "MP",
+      "shared_calling_code": true
+    },
+    {
+      "iso_code": "SC",
+      "name_ru": "Сейшельские Острова",
+      "label": "🇸🇨 Сейшельские Острова",
+      "calling_code": "+248",
+      "folder": "SC",
+      "shared_calling_code": false
+    },
+    {
+      "iso_code": "BL",
+      "name_ru": "Сен-Бартелеми",
+      "label": "🇧🇱 Сен-Бартелеми",
+      "calling_code": "+590",
+      "folder": "BL",
+      "shared_calling_code": true
+    },
+    {
+      "iso_code": "MF",
+      "name_ru": "Сен-Мартен",
+      "label": "🇲🇫 Сен-Мартен",
+      "calling_code": "+590",
+      "folder": "MF",
+      "shared_calling_code": true
+    },
+    {
+      "iso_code": "PM",
+      "name_ru": "Сен-Пьер и Микелон",
+      "label": "🇵🇲 Сен-Пьер и Микелон",
+      "calling_code": "+508",
+      "folder": "PM",
+      "shared_calling_code": false
+    },
+    {
+      "iso_code": "SN",
+      "name_ru": "Сенегал",
+      "label": "🇸🇳 Сенегал",
+      "calling_code": "+221",
+      "folder": "SN",
+      "shared_calling_code": false
+    },
+    {
+      "iso_code": "VC",
+      "name_ru": "Сент-Винсент и Гренадины",
+      "label": "🇻🇨 Сент-Винсент и Гренадины",
+      "calling_code": "+1",
+      "folder": "VC",
+      "shared_calling_code": true
+    },
+    {
+      "iso_code": "KN",
+      "name_ru": "Сент-Китс и Невис",
+      "label": "🇰🇳 Сент-Китс и Невис",
+      "calling_code": "+1",
+      "folder": "KN",
+      "shared_calling_code": true
+    },
+    {
+      "iso_code": "LC",
+      "name_ru": "Сент-Люсия",
+      "label": "🇱🇨 Сент-Люсия",
+      "calling_code": "+1",
+      "folder": "LC",
+      "shared_calling_code": true
+    },
+    {
+      "iso_code": "RS",
+      "name_ru": "Сербия",
+      "label": "🇷🇸 Сербия",
+      "calling_code": "+381",
+      "folder": "RS",
+      "shared_calling_code": false
+    },
+    {
+      "iso_code": "SG",
+      "name_ru": "Сингапур",
+      "label": "🇸🇬 Сингапур",
+      "calling_code": "+65",
+      "folder": "SG",
+      "shared_calling_code": false
+    },
+    {
+      "iso_code": "SX",
+      "name_ru": "Синт-Мартен",
+      "label": "🇸🇽 Синт-Мартен",
+      "calling_code": "+1",
+      "folder": "SX",
+      "shared_calling_code": true
+    },
+    {
+      "iso_code": "SY",
+      "name_ru": "Сирия",
+      "label": "🇸🇾 Сирия",
+      "calling_code": "+963",
+      "folder": "SY",
+      "shared_calling_code": false
+    },
+    {
+      "iso_code": "SK",
+      "name_ru": "Словакия",
+      "label": "🇸🇰 Словакия",
+      "calling_code": "+421",
+      "folder": "SK",
+      "shared_calling_code": false
+    },
+    {
+      "iso_code": "SI",
+      "name_ru": "Словения",
+      "label": "🇸🇮 Словения",
+      "calling_code": "+386",
+      "folder": "SI",
+      "shared_calling_code": false
+    },
+    {
+      "iso_code": "SB",
+      "name_ru": "Соломоновы острова",
+      "label": "🇸🇧 Соломоновы острова",
+      "calling_code": "+677",
+      "folder": "SB",
+      "shared_calling_code": false
+    },
+    {
+      "iso_code": "SO",
+      "name_ru": "Сомали",
+      "label": "🇸🇴 Сомали",
+      "calling_code": "+252",
+      "folder": "SO",
+      "shared_calling_code": false
+    },
+    {
+      "iso_code": "SD",
+      "name_ru": "Судан",
+      "label": "🇸🇩 Судан",
+      "calling_code": "+249",
+      "folder": "SD",
+      "shared_calling_code": false
+    },
+    {
+      "iso_code": "SR",
+      "name_ru": "Суринам",
+      "label": "🇸🇷 Суринам",
+      "calling_code": "+597",
+      "folder": "SR",
+      "shared_calling_code": false
+    },
+    {
+      "iso_code": "US",
+      "name_ru": "США",
+      "label": "🇺🇸 США",
+      "calling_code": "+1",
+      "folder": "USA",
+      "shared_calling_code": true
+    },
+    {
+      "iso_code": "SL",
+      "name_ru": "Сьерра-Леоне",
+      "label": "🇸🇱 Сьерра-Леоне",
+      "calling_code": "+232",
+      "folder": "SL",
+      "shared_calling_code": false
+    },
+    {
+      "iso_code": "TJ",
+      "name_ru": "Таджикистан",
+      "label": "🇹🇯 Таджикистан",
+      "calling_code": "+992",
+      "folder": "TJ",
+      "shared_calling_code": false
+    },
+    {
+      "iso_code": "TH",
+      "name_ru": "Таиланд",
+      "label": "🇹🇭 Таиланд",
+      "calling_code": "+66",
+      "folder": "TH",
+      "shared_calling_code": false
+    },
+    {
+      "iso_code": "TW",
+      "name_ru": "Тайвань",
+      "label": "🇹🇼 Тайвань",
+      "calling_code": "+886",
+      "folder": "TW",
+      "shared_calling_code": false
+    },
+    {
+      "iso_code": "TZ",
+      "name_ru": "Танзания",
+      "label": "🇹🇿 Танзания",
+      "calling_code": "+255",
+      "folder": "TZ",
+      "shared_calling_code": false
+    },
+    {
+      "iso_code": "TC",
+      "name_ru": "Теркс и Кайкос",
+      "label": "🇹🇨 Теркс и Кайкос",
+      "calling_code": "+1",
+      "folder": "TC",
+      "shared_calling_code": true
+    },
+    {
+      "iso_code": "TG",
+      "name_ru": "Того",
+      "label": "🇹🇬 Того",
+      "calling_code": "+228",
+      "folder": "TG",
+      "shared_calling_code": false
+    },
+    {
+      "iso_code": "TK",
+      "name_ru": "Токелау",
+      "label": "🇹🇰 Токелау",
+      "calling_code": "+690",
+      "folder": "TK",
+      "shared_calling_code": false
+    },
+    {
+      "iso_code": "TO",
+      "name_ru": "Тонга",
+      "label": "🇹🇴 Тонга",
+      "calling_code": "+676",
+      "folder": "TO",
+      "shared_calling_code": false
+    },
+    {
+      "iso_code": "TT",
+      "name_ru": "Тринидад и Тобаго",
+      "label": "🇹🇹 Тринидад и Тобаго",
+      "calling_code": "+1",
+      "folder": "TT",
+      "shared_calling_code": true
+    },
+    {
+      "iso_code": "TA",
+      "name_ru": "Тристан-да-Кунья",
+      "label": "🇹🇦 Тристан-да-Кунья",
+      "calling_code": "+290",
+      "folder": "TA",
+      "shared_calling_code": true
+    },
+    {
+      "iso_code": "TV",
+      "name_ru": "Тувалу",
+      "label": "🇹🇻 Тувалу",
+      "calling_code": "+688",
+      "folder": "TV",
+      "shared_calling_code": false
+    },
+    {
+      "iso_code": "TN",
+      "name_ru": "Тунис",
+      "label": "🇹🇳 Тунис",
+      "calling_code": "+216",
+      "folder": "TN",
+      "shared_calling_code": false
+    },
+    {
+      "iso_code": "TM",
+      "name_ru": "Туркменистан",
+      "label": "🇹🇲 Туркменистан",
+      "calling_code": "+993",
+      "folder": "TM",
+      "shared_calling_code": false
+    },
+    {
+      "iso_code": "TR",
+      "name_ru": "Турция",
+      "label": "🇹🇷 Турция",
+      "calling_code": "+90",
+      "folder": "TR",
+      "shared_calling_code": false
+    },
+    {
+      "iso_code": "UG",
+      "name_ru": "Уганда",
+      "label": "🇺🇬 Уганда",
+      "calling_code": "+256",
+      "folder": "UG",
+      "shared_calling_code": false
+    },
+    {
+      "iso_code": "UZ",
+      "name_ru": "Узбекистан",
+      "label": "🇺🇿 Узбекистан",
+      "calling_code": "+998",
+      "folder": "UZ",
+      "shared_calling_code": false
+    },
+    {
+      "iso_code": "UA",
+      "name_ru": "Украина",
+      "label": "🇺🇦 Украина",
+      "calling_code": "+380",
+      "folder": "Ukraine",
+      "shared_calling_code": false
+    },
+    {
+      "iso_code": "WF",
+      "name_ru": "Уоллис и Футуна",
+      "label": "🇼🇫 Уоллис и Футуна",
+      "calling_code": "+681",
+      "folder": "WF",
+      "shared_calling_code": false
+    },
+    {
+      "iso_code": "UY",
+      "name_ru": "Уругвай",
+      "label": "🇺🇾 Уругвай",
+      "calling_code": "+598",
+      "folder": "UY",
+      "shared_calling_code": false
+    },
+    {
+      "iso_code": "FO",
+      "name_ru": "Фарерские острова",
+      "label": "🇫🇴 Фарерские острова",
+      "calling_code": "+298",
+      "folder": "FO",
+      "shared_calling_code": false
+    },
+    {
+      "iso_code": "FJ",
+      "name_ru": "Фиджи",
+      "label": "🇫🇯 Фиджи",
+      "calling_code": "+679",
+      "folder": "FJ",
+      "shared_calling_code": false
+    },
+    {
+      "iso_code": "PH",
+      "name_ru": "Филиппины",
+      "label": "🇵🇭 Филиппины",
+      "calling_code": "+63",
+      "folder": "PH",
+      "shared_calling_code": false
+    },
+    {
+      "iso_code": "FI",
+      "name_ru": "Финляндия",
+      "label": "🇫🇮 Финляндия",
+      "calling_code": "+358",
+      "folder": "FI",
+      "shared_calling_code": true
+    },
+    {
+      "iso_code": "FK",
+      "name_ru": "Фолклендские острова",
+      "label": "🇫🇰 Фолклендские острова",
+      "calling_code": "+500",
+      "folder": "FK",
+      "shared_calling_code": false
+    },
+    {
+      "iso_code": "FR",
+      "name_ru": "Франция",
+      "label": "🇫🇷 Франция",
+      "calling_code": "+33",
+      "folder": "FR",
+      "shared_calling_code": false
+    },
+    {
+      "iso_code": "GF",
+      "name_ru": "Французская Гвинея",
+      "label": "🇬🇫 Французская Гвинея",
+      "calling_code": "+594",
+      "folder": "GF",
+      "shared_calling_code": false
+    },
+    {
+      "iso_code": "PF",
+      "name_ru": "Французская Полинезия",
+      "label": "🇵🇫 Французская Полинезия",
+      "calling_code": "+689",
+      "folder": "PF",
+      "shared_calling_code": false
+    },
+    {
+      "iso_code": "HR",
+      "name_ru": "Хорватия",
+      "label": "🇭🇷 Хорватия",
+      "calling_code": "+385",
+      "folder": "HR",
+      "shared_calling_code": false
+    },
+    {
+      "iso_code": "CF",
+      "name_ru": "Центральноафриканская Республика",
+      "label": "🇨🇫 Центральноафриканская Республика",
+      "calling_code": "+236",
+      "folder": "CF",
+      "shared_calling_code": false
+    },
+    {
+      "iso_code": "TD",
+      "name_ru": "Чад",
+      "label": "🇹🇩 Чад",
+      "calling_code": "+235",
+      "folder": "TD",
+      "shared_calling_code": false
+    },
+    {
+      "iso_code": "ME",
+      "name_ru": "Черногория",
+      "label": "🇲🇪 Черногория",
+      "calling_code": "+382",
+      "folder": "ME",
+      "shared_calling_code": false
+    },
+    {
+      "iso_code": "CZ",
+      "name_ru": "Чехия",
+      "label": "🇨🇿 Чехия",
+      "calling_code": "+420",
+      "folder": "CZ",
+      "shared_calling_code": false
+    },
+    {
+      "iso_code": "CL",
+      "name_ru": "Чили",
+      "label": "🇨🇱 Чили",
+      "calling_code": "+56",
+      "folder": "CL",
+      "shared_calling_code": false
+    },
+    {
+      "iso_code": "CH",
+      "name_ru": "Швейцария",
+      "label": "🇨🇭 Швейцария",
+      "calling_code": "+41",
+      "folder": "CH",
+      "shared_calling_code": false
+    },
+    {
+      "iso_code": "SE",
+      "name_ru": "Швеция",
+      "label": "🇸🇪 Швеция",
+      "calling_code": "+46",
+      "folder": "SE",
+      "shared_calling_code": false
+    },
+    {
+      "iso_code": "SJ",
+      "name_ru": "Шпицберген и Ян-Майен",
+      "label": "🇸🇯 Шпицберген и Ян-Майен",
+      "calling_code": "+47",
+      "folder": "SJ",
+      "shared_calling_code": true
+    },
+    {
+      "iso_code": "LK",
+      "name_ru": "Шри-Ланка",
+      "label": "🇱🇰 Шри-Ланка",
+      "calling_code": "+94",
+      "folder": "LK",
+      "shared_calling_code": false
+    },
+    {
+      "iso_code": "EC",
+      "name_ru": "Эквадор",
+      "label": "🇪🇨 Эквадор",
+      "calling_code": "+593",
+      "folder": "EC",
+      "shared_calling_code": false
+    },
+    {
+      "iso_code": "GQ",
+      "name_ru": "Экваториальная Гвинея",
+      "label": "🇬🇶 Экваториальная Гвинея",
+      "calling_code": "+240",
+      "folder": "GQ",
+      "shared_calling_code": false
+    },
+    {
+      "iso_code": "ER",
+      "name_ru": "Эритрея",
+      "label": "🇪🇷 Эритрея",
+      "calling_code": "+291",
+      "folder": "ER",
+      "shared_calling_code": false
+    },
+    {
+      "iso_code": "EE",
+      "name_ru": "Эстония",
+      "label": "🇪🇪 Эстония",
+      "calling_code": "+372",
+      "folder": "EE",
+      "shared_calling_code": false
+    },
+    {
+      "iso_code": "ET",
+      "name_ru": "Эфиопия",
+      "label": "🇪🇹 Эфиопия",
+      "calling_code": "+251",
+      "folder": "ET",
+      "shared_calling_code": false
+    },
+    {
+      "iso_code": "ZA",
+      "name_ru": "Южная Африка",
+      "label": "🇿🇦 Южная Африка",
+      "calling_code": "+27",
+      "folder": "ZA",
+      "shared_calling_code": false
+    },
+    {
+      "iso_code": "KR",
+      "name_ru": "Южная Корея",
+      "label": "🇰🇷 Южная Корея",
+      "calling_code": "+82",
+      "folder": "KR",
+      "shared_calling_code": false
+    },
+    {
+      "iso_code": "SS",
+      "name_ru": "Южный Судан",
+      "label": "🇸🇸 Южный Судан",
+      "calling_code": "+211",
+      "folder": "SS",
+      "shared_calling_code": false
+    },
+    {
+      "iso_code": "JM",
+      "name_ru": "Ямайка",
+      "label": "🇯🇲 Ямайка",
+      "calling_code": "+1",
+      "folder": "JM",
+      "shared_calling_code": true
+    },
+    {
+      "iso_code": "JP",
+      "name_ru": "Япония",
+      "label": "🇯🇵 Япония",
+      "calling_code": "+81",
+      "folder": "JP",
+      "shared_calling_code": false
+    }
+  ]
+}

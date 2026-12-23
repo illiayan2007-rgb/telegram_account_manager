@@ -1,0 +1,31 @@
+# Runtime artifacts — never commit
+.venv/
+__pycache__/
+*.pyc
+
+# Live data
+config.json
+manager.db
+manager.db-shm
+manager.db-wal
+group-join-queue.json
+notifications.json
+runtime-metrics.jsonl
+update_history.jsonl
+.restore_pending
+
+# Sessions and account material
+sessions/
+*.session
+*.session-journal
+tdata_exports/
+
+# Generated / operational
+logs/
+backups/
+diagnostics/
+state_snapshots/
+parsed_data/
+quarantine/
+avatars/**/_ADD_AVATARS_HERE.txt.bak
+UPDATE/*.zip

@@ -1,0 +1,5993 @@
+{
+  "format": "telegram-account-manager-geo-profile-pack",
+  "version": 3,
+  "manager_compatibility": "v15.21+",
+  "catalog_country_count": 245,
+  "extra_pack_count": 2,
+  "total_pack_count": 247,
+  "gender_count_per_geo": 2,
+  "first_names_per_gender": 100,
+  "last_names_per_gender": 100,
+  "profile_text_file_count": 1976,
+  "avatars_included": false,
+  "avatar_folder_count": 494,
+  "build_dependencies": {
+    "Faker": "40.36.0",
+    "Mimesis": "21.0.0",
+    "Babel": "2.18.0"
+  },
+  "extra_packs": [
+    {
+      "folder": "CIS",
+      "label": "🇰🇿/🇷🇺 СНГ"
+    },
+    {
+      "folder": "Other",
+      "label": "🌐 Другое"
+    }
+  ],
+  "geos": [
+    {
+      "iso_code": "AU",
+      "folder": "AU",
+      "label": "🇦🇺 Австралия",
+      "languages": [
+        "en"
+      ],
+      "name_locales": {
+        "faker": [
+          "en_AU",
+          "en_GB"
+        ],
+        "mimesis": [
+          "en-au",
+          "en-gb"
+        ]
+      },
+      "source": "generated_localized",
+      "first_names_per_gender": 100,
+      "last_names_per_gender": 100,
+      "bios_per_gender": 12,
+      "username_templates_per_gender": 12
+    },
+    {
+      "iso_code": "AT",
+      "folder": "AT",
+      "label": "🇦🇹 Австрия",
+      "languages": [
+        "de",
+        "hr",
+        "sl",
+        "hu",
+        "bar"
+      ],
+      "name_locales": {
+        "faker": [
+          "de_AT",
+          "de_DE",
+          "hr_HR",
+          "sl_SI",
+          "hu_HU"
+        ],
+        "mimesis": [
+          "de-at",
+          "de",
+          "hr",
+          "hu"
+        ]
+      },
+      "source": "generated_localized",
+      "first_names_per_gender": 100,
+      "last_names_per_gender": 100,
+      "bios_per_gender": 12,
+      "username_templates_per_gender": 12
+    },
+    {
+      "iso_code": "AZ",
+      "folder": "AZ",
+      "label": "🇦🇿 Азербайджан",
+      "languages": [
+        "az",
+        "tly"
+      ],
+      "name_locales": {
+        "faker": [
+          "az_AZ"
+        ],
+        "mimesis": [
+          "az"
+        ]
+      },
+      "source": "generated_localized",
+      "first_names_per_gender": 100,
+      "last_names_per_gender": 100,
+      "bios_per_gender": 12,
+      "username_templates_per_gender": 12
+    },
+    {
+      "iso_code": "AX",
+      "folder": "AX",
+      "label": "🇦🇽 Аландские острова",
+      "languages": [
+        "sv"
+      ],
+      "name_locales": {
+        "faker": [
+          "sv_SE"
+        ],
+        "mimesis": [
+          "sv"
+        ]
+      },
+      "source": "generated_localized",
+      "first_names_per_gender": 100,
+      "last_names_per_gender": 100,
+      "bios_per_gender": 12,
+      "username_templates_per_gender": 12
+    },
+    {
+      "iso_code": "AL",
+      "folder": "AL",
+      "label": "🇦🇱 Албания",
+      "languages": [
+        "sq"
+      ],
+      "name_locales": {
+        "faker": [
+          "sq_AL"
+        ],
+        "mimesis": [
+          "en-gb"
+        ]
+      },
+      "source": "generated_localized",
+      "first_names_per_gender": 100,
+      "last_names_per_gender": 100,
+      "bios_per_gender": 12,
+      "username_templates_per_gender": 12
+    },
+    {
+      "iso_code": "DZ",
+      "folder": "DZ",
+      "label": "🇩🇿 Алжир",
+      "languages": [
+        "ar",
+        "fr",
+        "arq",
+        "kab",
+        "en"
+      ],
+      "name_locales": {
+        "faker": [
+          "ar_DZ",
+          "fr_DZ",
+          "ar_AA",
+          "fr_FR",
+          "en_GB"
+        ],
+        "mimesis": [
+          "ar-dz",
+          "ar-ae",
+          "fr",
+          "en-gb"
+        ]
+      },
+      "source": "generated_localized",
+      "first_names_per_gender": 100,
+      "last_names_per_gender": 100,
+      "bios_per_gender": 12,
+      "username_templates_per_gender": 12
+    },
+    {
+      "iso_code": "AS",
+      "folder": "AS",
+      "label": "🇦🇸 Американское Самоа",
+      "languages": [
+        "sm",
+        "en"
+      ],
+      "name_locales": {
+        "faker": [
+          "en_GB"
+        ],
+        "mimesis": [
+          "en-gb"
+        ]
+      },
+      "source": "generated_localized",
+      "first_names_per_gender": 100,
+      "last_names_per_gender": 100,
+      "bios_per_gender": 12,
+      "username_templates_per_gender": 12
+    },
+    {
+      "iso_code": "AO",
+      "folder": "AO",
+      "label": "🇦🇴 Ангола",
+      "languages": [
+        "pt",
+        "umb",
+        "kmb"
+      ],
+      "name_locales": {
+        "faker": [
+          "pt_PT"
+        ],
+        "mimesis": [
+          "pt"
+        ]
+      },
+      "source": "generated_localized",
+      "first_names_per_gender": 100,
+      "last_names_per_gender": 100,
+      "bios_per_gender": 12,
+      "username_templates_per_gender": 12
+    },
+    {
+      "iso_code": "AI",
+      "folder": "AI",
+      "label": "🇦🇮 Ангуила",
+      "languages": [
+        "en"
+      ],
+      "name_locales": {
+        "faker": [
+          "en_GB"
+        ],
+        "mimesis": [
+          "en-gb"
+        ]
+      },
+      "source": "generated_localized",
+      "first_names_per_gender": 100,
+      "last_names_per_gender": 100,
+      "bios_per_gender": 12,
+      "username_templates_per_gender": 12
+    },
+    {
+      "iso_code": "AD",
+      "folder": "AD",
+      "label": "🇦🇩 Андорра",
+      "languages": [
+        "ca",
+        "es",
+        "fr"
+      ],
+      "name_locales": {
+        "faker": [
+          "es",
+          "fr_FR"
+        ],
+        "mimesis": [
+          "es",
+          "fr"
+        ]
+      },
+      "source": "generated_localized",
+      "first_names_per_gender": 100,
+      "last_names_per_gender": 100,
+      "bios_per_gender": 12,
+      "username_templates_per_gender": 12
+    },
+    {
+      "iso_code": "AG",
+      "folder": "AG",
+      "label": "🇦🇬 Антигуа и Барбуда",
+      "languages": [
+        "en"
+      ],
+      "name_locales": {
+        "faker": [
+          "en_GB"
+        ],
+        "mimesis": [
+          "en-gb"
+        ]
+      },
+      "source": "generated_localized",
+      "first_names_per_gender": 100,
+      "last_names_per_gender": 100,
+      "bios_per_gender": 12,
+      "username_templates_per_gender": 12
+    },
+    {
+      "iso_code": "AR",
+      "folder": "AR",
+      "label": "🇦🇷 Аргентина",
+      "languages": [
+        "es",
+        "en"
+      ],
+      "name_locales": {
+        "faker": [
+          "es_AR",
+          "es",
+          "en_GB"
+        ],
+        "mimesis": [
+          "es",
+          "en-gb"
+        ]
+      },
+      "source": "generated_localized",
+      "first_names_per_gender": 100,
+      "last_names_per_gender": 100,
+      "bios_per_gender": 12,
+      "username_templates_per_gender": 12
+    },
+    {
+      "iso_code": "AM",
+      "folder": "AM",
+      "label": "🇦🇲 Армения",
+      "languages": [
+        "hy"
+      ],
+      "name_locales": {
+        "faker": [
+          "hy_AM"
+        ],
+        "mimesis": [
+          "en-gb"
+        ]
+      },
+      "source": "generated_localized",
+      "first_names_per_gender": 100,
+      "last_names_per_gender": 100,
+      "bios_per_gender": 12,
+      "username_templates_per_gender": 12
+    },
+    {
+      "iso_code": "AW",
+      "folder": "AW",
+      "label": "🇦🇼 Аруба",
+      "languages": [
+        "nl",
+        "pap"
+      ],
+      "name_locales": {
+        "faker": [
+          "nl_NL"
+        ],
+        "mimesis": [
+          "nl"
+        ]
+      },
+      "source": "generated_localized",
+      "first_names_per_gender": 100,
+      "last_names_per_gender": 100,
+      "bios_per_gender": 12,
+      "username_templates_per_gender": 12
+    },
+    {
+      "iso_code": "AF",
+      "folder": "AF",
+      "label": "🇦🇫 Афганистан",
+      "languages": [
+        "fa",
+        "ps",
+        "uz",
+        "tk",
+        "haz"
+      ],
+      "name_locales": {
+        "faker": [
+          "fa_IR",
+          "uz_UZ"
+        ],
+        "mimesis": [
+          "fa"
+        ]
+      },
+      "source": "generated_localized",
+      "first_names_per_gender": 100,
+      "last_names_per_gender": 100,
+      "bios_per_gender": 12,
+      "username_templates_per_gender": 12
+    },
+    {
+      "iso_code": "BS",
+      "folder": "BS",
+      "label": "🇧🇸 Багамские острова",
+      "languages": [
+        "en"
+      ],
+      "name_locales": {
+        "faker": [
+          "en_GB"
+        ],
+        "mimesis": [
+          "en-gb"
+        ]
+      },
+      "source": "generated_localized",
+      "first_names_per_gender": 100,
+      "last_names_per_gender": 100,
+      "bios_per_gender": 12,
+      "username_templates_per_gender": 12
+    },
+    {
+      "iso_code": "BD",
+      "folder": "BD",
+      "label": "🇧🇩 Бангладеш",
+      "languages": [
+        "bn",
+        "en",
+        "rkt",
+        "syl"
+      ],
+      "name_locales": {
+        "faker": [
+          "bn_BD",
+          "en_BD",
+          "en_GB"
+        ],
+        "mimesis": [
+          "en-gb"
+        ]
+      },
+      "source": "generated_localized",
+      "first_names_per_gender": 100,
+      "last_names_per_gender": 100,
+      "bios_per_gender": 12,
+      "username_templates_per_gender": 12
+    },
+    {
+      "iso_code": "BB",
+      "folder": "BB",
+      "label": "🇧🇧 Барбадос",
+      "languages": [
+        "en"
+      ],
+      "name_locales": {
+        "faker": [
+          "en_GB"
+        ],
+        "mimesis": [
+          "en-gb"
+        ]
+      },
+      "source": "generated_localized",
+      "first_names_per_gender": 100,
+      "last_names_per_gender": 100,
+      "bios_per_gender": 12,
+      "username_templates_per_gender": 12
+    },
+    {
+      "iso_code": "BH",
+      "folder": "BH",
+      "label": "🇧🇭 Бахрейн",
+      "languages": [
+        "ar"
+      ],
+      "name_locales": {
+        "faker": [
+          "ar_BH",
+          "ar_AA"
+        ],
+        "mimesis": [
+          "ar-ae"
+        ]
+      },
+      "source": "generated_localized",
+      "first_names_per_gender": 100,
+      "last_names_per_gender": 100,
+      "bios_per_gender": 12,
+      "username_templates_per_gender": 12
+    },
+    {
+      "iso_code": "BY",
+      "folder": "BY",
+      "label": "🇧🇾 Беларусь",
+      "languages": [
+        "be",
+        "ru"
+      ],
+      "name_locales": {
+        "faker": [
+          "ru_RU"
+        ],
+        "mimesis": [
+          "ru"
+        ]
+      },
+      "source": "generated_localized",
+      "first_names_per_gender": 100,
+      "last_names_per_gender": 100,
+      "bios_per_gender": 12,
+      "username_templates_per_gender": 12
+    },
+    {
+      "iso_code": "BZ",
+      "folder": "BZ",
+      "label": "🇧🇿 Белиз",
+      "languages": [
+        "en",
+        "es"
+      ],
+      "name_locales": {
+        "faker": [
+          "en_GB",
+          "es"
+        ],
+        "mimesis": [
+          "en-gb",
+          "es"
+        ]
+      },
+      "source": "generated_localized",
+      "first_names_per_gender": 100,
+      "last_names_per_gender": 100,
+      "bios_per_gender": 12,
+      "username_templates_per_gender": 12
+    },
+    {
+      "iso_code": "BE",
+      "folder": "BE",
+      "label": "🇧🇪 Бельгия",
+      "languages": [
+        "nl",
+        "fr",
+        "de",
+        "en",
+        "vls"
+      ],
+      "name_locales": {
+        "faker": [
+          "fr_BE",
+          "nl_BE",
+          "nl_NL",
+          "fr_FR",
+          "de_DE",
+          "en_GB"
+        ],
+        "mimesis": [
+          "nl-be",
+          "nl",
+          "fr",
+          "de",
+          "en-gb"
+        ]
+      },
+      "source": "generated_localized",
+      "first_names_per_gender": 100,
+      "last_names_per_gender": 100,
+      "bios_per_gender": 12,
+      "username_templates_per_gender": 12
+    },
+    {
+      "iso_code": "BJ",
+      "folder": "BJ",
+      "label": "🇧🇯 Бенин",
+      "languages": [
+        "fr",
+        "fon",
+        "yo"
+      ],
+      "name_locales": {
+        "faker": [
+          "fr_FR",
+          "yo_NG"
+        ],
+        "mimesis": [
+          "fr"
+        ]
+      },
+      "source": "generated_localized",
+      "first_names_per_gender": 100,
+      "last_names_per_gender": 100,
+      "bios_per_gender": 12,
+      "username_templates_per_gender": 12
+    },
+    {
+      "iso_code": "BM",
+      "folder": "BM",
+      "label": "🇧🇲 Бермудские острова",
+      "languages": [
+        "en"
+      ],
+      "name_locales": {
+        "faker": [
+          "en_GB"
+        ],
+        "mimesis": [
+          "en-gb"
+        ]
+      },
+      "source": "generated_localized",
+      "first_names_per_gender": 100,
+      "last_names_per_gender": 100,
+      "bios_per_gender": 12,
+      "username_templates_per_gender": 12
+    },
+    {
+      "iso_code": "BG",
+      "folder": "BG",
+      "label": "🇧🇬 Болгария",
+      "languages": [
+        "bg",
+        "en",
+        "ru",
+        "tr",
+        "de"
+      ],
+      "name_locales": {
+        "faker": [
+          "bg_BG",
+          "en_GB",
+          "ru_RU",
+          "tr_TR",
+          "de_DE"
+        ],
+        "mimesis": [
+          "en-gb",
+          "ru",
+          "tr",
+          "de"
+        ]
+      },
+      "source": "generated_localized",
+      "first_names_per_gender": 100,
+      "last_names_per_gender": 100,
+      "bios_per_gender": 12,
+      "username_templates_per_gender": 12
+    },
+    {
+      "iso_code": "BO",
+      "folder": "BO",
+      "label": "🇧🇴 Боливия",
+      "languages": [
+        "es",
+        "qu",
+        "ay"
+      ],
+      "name_locales": {
+        "faker": [
+          "es"
+        ],
+        "mimesis": [
+          "es"
+        ]
+      },
+      "source": "generated_localized",
+      "first_names_per_gender": 100,
+      "last_names_per_gender": 100,
+      "bios_per_gender": 12,
+      "username_templates_per_gender": 12
+    },
+    {
+      "iso_code": "BQ",
+      "folder": "BQ",
+      "label": "🇧🇶 Бонэйр, Синт-Эстатиус и Саба",
+      "languages": [
+        "nl",
+        "pap"
+      ],
+      "name_locales": {
+        "faker": [
+          "nl_NL"
+        ],
+        "mimesis": [
+          "nl"
+        ]
+      },
+      "source": "generated_localized",
+      "first_names_per_gender": 100,
+      "last_names_per_gender": 100,
+      "bios_per_gender": 12,
+      "username_templates_per_gender": 12
+    },
+    {
+      "iso_code": "BA",
+      "folder": "BA",
+      "label": "🇧🇦 Босния и Герцеговина",
+      "languages": [
+        "bs",
+        "hr",
+        "sr",
+        "en"
+      ],
+      "name_locales": {
+        "faker": [
+          "bs_BA",
+          "sr_BA",
+          "hr_HR",
+          "en_GB"
+        ],
+        "mimesis": [
+          "hr",
+          "en-gb"
+        ]
+      },
+      "source": "generated_localized",
+      "first_names_per_gender": 100,
+      "last_names_per_gender": 100,
+      "bios_per_gender": 12,
+      "username_templates_per_gender": 12
+    },
+    {
+      "iso_code": "BW",
+      "folder": "BW",
+      "label": "🇧🇼 Ботсвана",
+      "languages": [
+        "en",
+        "tn"
+      ],
+      "name_locales": {
+        "faker": [
+          "en_GB",
+          "zu_ZA"
+        ],
+        "mimesis": [
+          "en-gb"
+        ]
+      },
+      "source": "generated_localized",
+      "first_names_per_gender": 100,
+      "last_names_per_gender": 100,
+      "bios_per_gender": 12,
+      "username_templates_per_gender": 12
+    },
+    {
+      "iso_code": "BR",
+      "folder": "Brazil",
+      "label": "🇧🇷 Бразилия",
+      "languages": [
+        "pt",
+        "vec",
+        "en"
+      ],
+      "name_locales": {
+        "faker": [
+          "pt_BR",
+          "pt_PT",
+          "en_GB"
+        ],
+        "mimesis": [
+          "pt-br",
+          "pt",
+          "en-gb"
+        ]
+      },
+      "source": "preserved_curated",
+      "first_names_per_gender": 100,
+      "last_names_per_gender": 100,
+      "bios_per_gender": 12,
+      "username_templates_per_gender": 12
+    },
+    {
+      "iso_code": "IO",
+      "folder": "IO",
+      "label": "🇮🇴 Британская территория в Индийском океане",
+      "languages": [
+        "en"
+      ],
+      "name_locales": {
+        "faker": [
+          "en_GB"
+        ],
+        "mimesis": [
+          "en-gb"
+        ]
+      },
+      "source": "generated_localized",
+      "first_names_per_gender": 100,
+      "last_names_per_gender": 100,
+      "bios_per_gender": 12,
+      "username_templates_per_gender": 12
+    },
+    {
+      "iso_code": "VG",
+      "folder": "VG",
+      "label": "🇻🇬 Британские Виргинские острова",
+      "languages": [
+        "en"
+      ],
+      "name_locales": {
+        "faker": [
+          "en_GB"
+        ],
+        "mimesis": [
+          "en-gb"
+        ]
+      },
+      "source": "generated_localized",
+      "first_names_per_gender": 100,
+      "last_names_per_gender": 100,
+      "bios_per_gender": 12,
+      "username_templates_per_gender": 12
+    },
+    {
+      "iso_code": "BN",
+      "folder": "BN",
+      "label": "🇧🇳 Бруней",
+      "languages": [
+        "ms",
+        "zh"
+      ],
+      "name_locales": {
+        "faker": [
+          "id_ID",
+          "zh_CN"
+        ],
+        "mimesis": [
+          "zh"
+        ]
+      },
+      "source": "generated_localized",
+      "first_names_per_gender": 100,
+      "last_names_per_gender": 100,
+      "bios_per_gender": 12,
+      "username_templates_per_gender": 12
+    },
+    {
+      "iso_code": "BF",
+      "folder": "BF",
+      "label": "🇧🇫 Буркина-Фасо",
+      "languages": [
+        "fr",
+        "mos",
+        "dyu"
+      ],
+      "name_locales": {
+        "faker": [
+          "fr_FR"
+        ],
+        "mimesis": [
+          "fr"
+        ]
+      },
+      "source": "generated_localized",
+      "first_names_per_gender": 100,
+      "last_names_per_gender": 100,
+      "bios_per_gender": 12,
+      "username_templates_per_gender": 12
+    },
+    {
+      "iso_code": "BI",
+      "folder": "BI",
+      "label": "🇧🇮 Бурунди",
+      "languages": [
+        "rn",
+        "fr",
+        "en"
+      ],
+      "name_locales": {
+        "faker": [
+          "sw",
+          "fr_FR",
+          "en_GB"
+        ],
+        "mimesis": [
+          "fr",
+          "en-gb"
+        ]
+      },
+      "source": "generated_localized",
+      "first_names_per_gender": 100,
+      "last_names_per_gender": 100,
+      "bios_per_gender": 12,
+      "username_templates_per_gender": 12
+    },
+    {
+      "iso_code": "BT",
+      "folder": "BT",
+      "label": "🇧🇹 Бутан",
+      "languages": [
+        "dz",
+        "ne",
+        "tsj",
+        "en"
+      ],
+      "name_locales": {
+        "faker": [
+          "ne_NP",
+          "en_GB"
+        ],
+        "mimesis": [
+          "en-gb"
+        ]
+      },
+      "source": "generated_localized",
+      "first_names_per_gender": 100,
+      "last_names_per_gender": 100,
+      "bios_per_gender": 12,
+      "username_templates_per_gender": 12
+    },
+    {
+      "iso_code": "VU",
+      "folder": "VU",
+      "label": "🇻🇺 Вануату",
+      "languages": [
+        "bi",
+        "en",
+        "fr"
+      ],
+      "name_locales": {
+        "faker": [
+          "en_GB",
+          "fr_FR"
+        ],
+        "mimesis": [
+          "en-gb",
+          "fr"
+        ]
+      },
+      "source": "generated_localized",
+      "first_names_per_gender": 100,
+      "last_names_per_gender": 100,
+      "bios_per_gender": 12,
+      "username_templates_per_gender": 12
+    },
+    {
+      "iso_code": "VA",
+      "folder": "VA",
+      "label": "🇻🇦 Ватикан",
+      "languages": [
+        "it",
+        "la"
+      ],
+      "name_locales": {
+        "faker": [
+          "it_IT",
+          "la"
+        ],
+        "mimesis": [
+          "it"
+        ]
+      },
+      "source": "generated_localized",
+      "first_names_per_gender": 100,
+      "last_names_per_gender": 100,
+      "bios_per_gender": 12,
+      "username_templates_per_gender": 12
+    },
+    {
+      "iso_code": "GB",
+      "folder": "United_Kingdom",
+      "label": "🇬🇧 Великобритания",
+      "languages": [
+        "en",
+        "cy",
+        "ga",
+        "gd",
+        "fr"
+      ],
+      "name_locales": {
+        "faker": [
+          "en_GB",
+          "ga_IE",
+          "fr_FR"
+        ],
+        "mimesis": [
+          "en-gb",
+          "fr"
+        ]
+      },
+      "source": "preserved_curated",
+      "first_names_per_gender": 100,
+      "last_names_per_gender": 100,
+      "bios_per_gender": 12,
+      "username_templates_per_gender": 12
+    },
+    {
+      "iso_code": "HU",
+      "folder": "HU",
+      "label": "🇭🇺 Венгрия",
+      "languages": [
+        "hu",
+        "en",
+        "de"
+      ],
+      "name_locales": {
+        "faker": [
+          "hu_HU",
+          "en_GB",
+          "de_DE"
+        ],
+        "mimesis": [
+          "hu",
+          "en-gb",
+          "de"
+        ]
+      },
+      "source": "generated_localized",
+      "first_names_per_gender": 100,
+      "last_names_per_gender": 100,
+      "bios_per_gender": 12,
+      "username_templates_per_gender": 12
+    },
+    {
+      "iso_code": "VE",
+      "folder": "VE",
+      "label": "🇻🇪 Венесуэла",
+      "languages": [
+        "es"
+      ],
+      "name_locales": {
+        "faker": [
+          "es"
+        ],
+        "mimesis": [
+          "es"
+        ]
+      },
+      "source": "generated_localized",
+      "first_names_per_gender": 100,
+      "last_names_per_gender": 100,
+      "bios_per_gender": 12,
+      "username_templates_per_gender": 12
+    },
+    {
+      "iso_code": "VI",
+      "folder": "VI",
+      "label": "🇻🇮 Виргинские острова Соединенных Штатов",
+      "languages": [
+        "en"
+      ],
+      "name_locales": {
+        "faker": [
+          "en_GB"
+        ],
+        "mimesis": [
+          "en-gb"
+        ]
+      },
+      "source": "generated_localized",
+      "first_names_per_gender": 100,
+      "last_names_per_gender": 100,
+      "bios_per_gender": 12,
+      "username_templates_per_gender": 12
+    },
+    {
+      "iso_code": "TL",
+      "folder": "TL",
+      "label": "🇹🇱 Восточный Тимор",
+      "languages": [
+        "pt",
+        "tet"
+      ],
+      "name_locales": {
+        "faker": [
+          "pt_PT"
+        ],
+        "mimesis": [
+          "pt"
+        ]
+      },
+      "source": "generated_localized",
+      "first_names_per_gender": 100,
+      "last_names_per_gender": 100,
+      "bios_per_gender": 12,
+      "username_templates_per_gender": 12
+    },
+    {
+      "iso_code": "VN",
+      "folder": "Vietnam",
+      "label": "🇻🇳 Вьетнам",
+      "languages": [
+        "vi"
+      ],
+      "name_locales": {
+        "faker": [
+          "vi_VN"
+        ],
+        "mimesis": [
+          "en-gb"
+        ]
+      },
+      "source": "preserved_curated",
+      "first_names_per_gender": 100,
+      "last_names_per_gender": 100,
+      "bios_per_gender": 12,
+      "username_templates_per_gender": 12
+    },
+    {
+      "iso_code": "GA",
+      "folder": "GA",
+      "label": "🇬🇦 Габон",
+      "languages": [
+        "fr",
+        "puu"
+      ],
+      "name_locales": {
+        "faker": [
+          "fr_FR"
+        ],
+        "mimesis": [
+          "fr"
+        ]
+      },
+      "source": "generated_localized",
+      "first_names_per_gender": 100,
+      "last_names_per_gender": 100,
+      "bios_per_gender": 12,
+      "username_templates_per_gender": 12
+    },
+    {
+      "iso_code": "HT",
+      "folder": "HT",
+      "label": "🇭🇹 Гаити",
+      "languages": [
+        "ht",
+        "fr"
+      ],
+      "name_locales": {
+        "faker": [
+          "fr_FR"
+        ],
+        "mimesis": [
+          "fr"
+        ]
+      },
+      "source": "generated_localized",
+      "first_names_per_gender": 100,
+      "last_names_per_gender": 100,
+      "bios_per_gender": 12,
+      "username_templates_per_gender": 12
+    },
+    {
+      "iso_code": "GY",
+      "folder": "GY",
+      "label": "🇬🇾 Гайана",
+      "languages": [
+        "en"
+      ],
+      "name_locales": {
+        "faker": [
+          "en_GB"
+        ],
+        "mimesis": [
+          "en-gb"
+        ]
+      },
+      "source": "generated_localized",
+      "first_names_per_gender": 100,
+      "last_names_per_gender": 100,
+      "bios_per_gender": 12,
+      "username_templates_per_gender": 12
+    },
+    {
+      "iso_code": "GM",
+      "folder": "GM",
+      "label": "🇬🇲 Гамбия",
+      "languages": [
+        "en",
+        "man"
+      ],
+      "name_locales": {
+        "faker": [
+          "en_GB"
+        ],
+        "mimesis": [
+          "en-gb"
+        ]
+      },
+      "source": "generated_localized",
+      "first_names_per_gender": 100,
+      "last_names_per_gender": 100,
+      "bios_per_gender": 12,
+      "username_templates_per_gender": 12
+    },
+    {
+      "iso_code": "GH",
+      "folder": "GH",
+      "label": "🇬🇭 Гана",
+      "languages": [
+        "ak",
+        "en",
+        "ee",
+        "gaa",
+        "abr"
+      ],
+      "name_locales": {
+        "faker": [
+          "en_GB"
+        ],
+        "mimesis": [
+          "en-gb"
+        ]
+      },
+      "source": "generated_localized",
+      "first_names_per_gender": 100,
+      "last_names_per_gender": 100,
+      "bios_per_gender": 12,
+      "username_templates_per_gender": 12
+    },
+    {
+      "iso_code": "GP",
+      "folder": "GP",
+      "label": "🇬🇵 Гваделупа",
+      "languages": [
+        "fr"
+      ],
+      "name_locales": {
+        "faker": [
+          "fr_FR"
+        ],
+        "mimesis": [
+          "fr"
+        ]
+      },
+      "source": "generated_localized",
+      "first_names_per_gender": 100,
+      "last_names_per_gender": 100,
+      "bios_per_gender": 12,
+      "username_templates_per_gender": 12
+    },
+    {
+      "iso_code": "GT",
+      "folder": "GT",
+      "label": "🇬🇹 Гватемала",
+      "languages": [
+        "es",
+        "quc"
+      ],
+      "name_locales": {
+        "faker": [
+          "es"
+        ],
+        "mimesis": [
+          "es"
+        ]
+      },
+      "source": "generated_localized",
+      "first_names_per_gender": 100,
+      "last_names_per_gender": 100,
+      "bios_per_gender": 12,
+      "username_templates_per_gender": 12
+    },
+    {
+      "iso_code": "GN",
+      "folder": "GN",
+      "label": "🇬🇳 Гвинея",
+      "languages": [
+        "fr",
+        "ff",
+        "man",
+        "sus",
+        "nqo"
+      ],
+      "name_locales": {
+        "faker": [
+          "fr_FR"
+        ],
+        "mimesis": [
+          "fr"
+        ]
+      },
+      "source": "generated_localized",
+      "first_names_per_gender": 100,
+      "last_names_per_gender": 100,
+      "bios_per_gender": 12,
+      "username_templates_per_gender": 12
+    },
+    {
+      "iso_code": "GW",
+      "folder": "GW",
+      "label": "🇬🇼 Гвинея-Бисау",
+      "languages": [
+        "pt",
+        "fr"
+      ],
+      "name_locales": {
+        "faker": [
+          "pt_PT",
+          "fr_FR"
+        ],
+        "mimesis": [
+          "pt",
+          "fr"
+        ]
+      },
+      "source": "generated_localized",
+      "first_names_per_gender": 100,
+      "last_names_per_gender": 100,
+      "bios_per_gender": 12,
+      "username_templates_per_gender": 12
+    },
+    {
+      "iso_code": "DE",
+      "folder": "Germany",
+      "label": "🇩🇪 Германия",
+      "languages": [
+        "de",
+        "frr",
+        "en",
+        "fr",
+        "bar"
+      ],
+      "name_locales": {
+        "faker": [
+          "de_DE",
+          "en_GB",
+          "fr_FR"
+        ],
+        "mimesis": [
+          "de",
+          "en-gb",
+          "fr"
+        ]
+      },
+      "source": "preserved_curated",
+      "first_names_per_gender": 100,
+      "last_names_per_gender": 100,
+      "bios_per_gender": 12,
+      "username_templates_per_gender": 12
+    },
+    {
+      "iso_code": "GG",
+      "folder": "GG",
+      "label": "🇬🇬 Гернси",
+      "languages": [
+        "en"
+      ],
+      "name_locales": {
+        "faker": [
+          "en_GB"
+        ],
+        "mimesis": [
+          "en-gb"
+        ]
+      },
+      "source": "generated_localized",
+      "first_names_per_gender": 100,
+      "last_names_per_gender": 100,
+      "bios_per_gender": 12,
+      "username_templates_per_gender": 12
+    },
+    {
+      "iso_code": "GI",
+      "folder": "GI",
+      "label": "🇬🇮 Гибралтар",
+      "languages": [
+        "en",
+        "es"
+      ],
+      "name_locales": {
+        "faker": [
+          "en_GB",
+          "es"
+        ],
+        "mimesis": [
+          "en-gb",
+          "es"
+        ]
+      },
+      "source": "generated_localized",
+      "first_names_per_gender": 100,
+      "last_names_per_gender": 100,
+      "bios_per_gender": 12,
+      "username_templates_per_gender": 12
+    },
+    {
+      "iso_code": "HN",
+      "folder": "HN",
+      "label": "🇭🇳 Гондурас",
+      "languages": [
+        "es"
+      ],
+      "name_locales": {
+        "faker": [
+          "es"
+        ],
+        "mimesis": [
+          "es"
+        ]
+      },
+      "source": "generated_localized",
+      "first_names_per_gender": 100,
+      "last_names_per_gender": 100,
+      "bios_per_gender": 12,
+      "username_templates_per_gender": 12
+    },
+    {
+      "iso_code": "HK",
+      "folder": "HK",
+      "label": "🇭🇰 Гонконг",
+      "languages": [
+        "zh",
+        "en",
+        "yue"
+      ],
+      "name_locales": {
+        "faker": [
+          "zh_CN",
+          "en_GB"
+        ],
+        "mimesis": [
+          "zh",
+          "en-gb"
+        ]
+      },
+      "source": "generated_localized",
+      "first_names_per_gender": 100,
+      "last_names_per_gender": 100,
+      "bios_per_gender": 12,
+      "username_templates_per_gender": 12
+    },
+    {
+      "iso_code": "GD",
+      "folder": "GD",
+      "label": "🇬🇩 Гренада",
+      "languages": [
+        "en"
+      ],
+      "name_locales": {
+        "faker": [
+          "en_GB"
+        ],
+        "mimesis": [
+          "en-gb"
+        ]
+      },
+      "source": "generated_localized",
+      "first_names_per_gender": 100,
+      "last_names_per_gender": 100,
+      "bios_per_gender": 12,
+      "username_templates_per_gender": 12
+    },
+    {
+      "iso_code": "GL",
+      "folder": "GL",
+      "label": "🇬🇱 Гренландия",
+      "languages": [
+        "kl",
+        "da"
+      ],
+      "name_locales": {
+        "faker": [
+          "da_DK"
+        ],
+        "mimesis": [
+          "da"
+        ]
+      },
+      "source": "generated_localized",
+      "first_names_per_gender": 100,
+      "last_names_per_gender": 100,
+      "bios_per_gender": 12,
+      "username_templates_per_gender": 12
+    },
+    {
+      "iso_code": "GR",
+      "folder": "GR",
+      "label": "🇬🇷 Греция",
+      "languages": [
+        "el",
+        "en",
+        "fr",
+        "de"
+      ],
+      "name_locales": {
+        "faker": [
+          "el_GR",
+          "en_GB",
+          "fr_FR",
+          "de_DE"
+        ],
+        "mimesis": [
+          "el",
+          "en-gb",
+          "fr",
+          "de"
+        ]
+      },
+      "source": "generated_localized",
+      "first_names_per_gender": 100,
+      "last_names_per_gender": 100,
+      "bios_per_gender": 12,
+      "username_templates_per_gender": 12
+    },
+    {
+      "iso_code": "GE",
+      "folder": "GE",
+      "label": "🇬🇪 Грузия",
+      "languages": [
+        "ka",
+        "ab",
+        "os",
+        "xmf",
+        "ru"
+      ],
+      "name_locales": {
+        "faker": [
+          "ka_GE",
+          "ru_RU"
+        ],
+        "mimesis": [
+          "ru"
+        ]
+      },
+      "source": "generated_localized",
+      "first_names_per_gender": 100,
+      "last_names_per_gender": 100,
+      "bios_per_gender": 12,
+      "username_templates_per_gender": 12
+    },
+    {
+      "iso_code": "GU",
+      "folder": "GU",
+      "label": "🇬🇺 Гуам",
+      "languages": [
+        "en",
+        "ch"
+      ],
+      "name_locales": {
+        "faker": [
+          "en_GB"
+        ],
+        "mimesis": [
+          "en-gb"
+        ]
+      },
+      "source": "generated_localized",
+      "first_names_per_gender": 100,
+      "last_names_per_gender": 100,
+      "bios_per_gender": 12,
+      "username_templates_per_gender": 12
+    },
+    {
+      "iso_code": "DK",
+      "folder": "DK",
+      "label": "🇩🇰 Дания",
+      "languages": [
+        "da",
+        "de",
+        "kl",
+        "en",
+        "sv"
+      ],
+      "name_locales": {
+        "faker": [
+          "da_DK",
+          "de_DE",
+          "en_GB",
+          "sv_SE"
+        ],
+        "mimesis": [
+          "da",
+          "de",
+          "en-gb",
+          "sv"
+        ]
+      },
+      "source": "generated_localized",
+      "first_names_per_gender": 100,
+      "last_names_per_gender": 100,
+      "bios_per_gender": 12,
+      "username_templates_per_gender": 12
+    },
+    {
+      "iso_code": "CD",
+      "folder": "CD",
+      "label": "🇨🇩 Демократическая Республика Конго",
+      "languages": [
+        "fr",
+        "sw",
+        "lua",
+        "ln",
+        "kg"
+      ],
+      "name_locales": {
+        "faker": [
+          "fr_FR",
+          "sw"
+        ],
+        "mimesis": [
+          "fr"
+        ]
+      },
+      "source": "generated_localized",
+      "first_names_per_gender": 100,
+      "last_names_per_gender": 100,
+      "bios_per_gender": 12,
+      "username_templates_per_gender": 12
+    },
+    {
+      "iso_code": "JE",
+      "folder": "JE",
+      "label": "🇯🇪 Джерси",
+      "languages": [
+        "en"
+      ],
+      "name_locales": {
+        "faker": [
+          "en_GB"
+        ],
+        "mimesis": [
+          "en-gb"
+        ]
+      },
+      "source": "generated_localized",
+      "first_names_per_gender": 100,
+      "last_names_per_gender": 100,
+      "bios_per_gender": 12,
+      "username_templates_per_gender": 12
+    },
+    {
+      "iso_code": "DJ",
+      "folder": "DJ",
+      "label": "🇩🇯 Джибути",
+      "languages": [
+        "fr",
+        "ar",
+        "aa",
+        "so"
+      ],
+      "name_locales": {
+        "faker": [
+          "fr_FR",
+          "ar_AA",
+          "sw"
+        ],
+        "mimesis": [
+          "fr",
+          "ar-ae"
+        ]
+      },
+      "source": "generated_localized",
+      "first_names_per_gender": 100,
+      "last_names_per_gender": 100,
+      "bios_per_gender": 12,
+      "username_templates_per_gender": 12
+    },
+    {
+      "iso_code": "DM",
+      "folder": "DM",
+      "label": "🇩🇲 Доминика",
+      "languages": [
+        "en"
+      ],
+      "name_locales": {
+        "faker": [
+          "en_GB"
+        ],
+        "mimesis": [
+          "en-gb"
+        ]
+      },
+      "source": "generated_localized",
+      "first_names_per_gender": 100,
+      "last_names_per_gender": 100,
+      "bios_per_gender": 12,
+      "username_templates_per_gender": 12
+    },
+    {
+      "iso_code": "DO",
+      "folder": "DO",
+      "label": "🇩🇴 Доминиканская Республика",
+      "languages": [
+        "es"
+      ],
+      "name_locales": {
+        "faker": [
+          "es"
+        ],
+        "mimesis": [
+          "es"
+        ]
+      },
+      "source": "generated_localized",
+      "first_names_per_gender": 100,
+      "last_names_per_gender": 100,
+      "bios_per_gender": 12,
+      "username_templates_per_gender": 12
+    },
+    {
+      "iso_code": "EG",
+      "folder": "EG",
+      "label": "🇪🇬 Египт",
+      "languages": [
+        "ar",
+        "arz",
+        "en",
+        "cop"
+      ],
+      "name_locales": {
+        "faker": [
+          "ar_EG",
+          "ar_AA",
+          "en_GB"
+        ],
+        "mimesis": [
+          "ar-eg",
+          "ar-ae",
+          "en-gb"
+        ]
+      },
+      "source": "generated_localized",
+      "first_names_per_gender": 100,
+      "last_names_per_gender": 100,
+      "bios_per_gender": 12,
+      "username_templates_per_gender": 12
+    },
+    {
+      "iso_code": "ZM",
+      "folder": "ZM",
+      "label": "🇿🇲 Замбия",
+      "languages": [
+        "en",
+        "bem",
+        "ny",
+        "toi",
+        "loz"
+      ],
+      "name_locales": {
+        "faker": [
+          "en_GB",
+          "sw"
+        ],
+        "mimesis": [
+          "en-gb"
+        ]
+      },
+      "source": "generated_localized",
+      "first_names_per_gender": 100,
+      "last_names_per_gender": 100,
+      "bios_per_gender": 12,
+      "username_templates_per_gender": 12
+    },
+    {
+      "iso_code": "EH",
+      "folder": "EH",
+      "label": "🇪🇭 Западная Сахара",
+      "languages": [
+        "ar"
+      ],
+      "name_locales": {
+        "faker": [
+          "ar_AA"
+        ],
+        "mimesis": [
+          "ar-ae"
+        ]
+      },
+      "source": "generated_localized",
+      "first_names_per_gender": 100,
+      "last_names_per_gender": 100,
+      "bios_per_gender": 12,
+      "username_templates_per_gender": 12
+    },
+    {
+      "iso_code": "CV",
+      "folder": "CV",
+      "label": "🇨🇻 Зеленый Мыс",
+      "languages": [
+        "pt",
+        "kea"
+      ],
+      "name_locales": {
+        "faker": [
+          "pt_PT"
+        ],
+        "mimesis": [
+          "pt"
+        ]
+      },
+      "source": "generated_localized",
+      "first_names_per_gender": 100,
+      "last_names_per_gender": 100,
+      "bios_per_gender": 12,
+      "username_templates_per_gender": 12
+    },
+    {
+      "iso_code": "ZW",
+      "folder": "ZW",
+      "label": "🇿🇼 Зимбабве",
+      "languages": [
+        "sn",
+        "en",
+        "nd",
+        "mxc",
+        "ndc"
+      ],
+      "name_locales": {
+        "faker": [
+          "sw",
+          "en_GB",
+          "zu_ZA"
+        ],
+        "mimesis": [
+          "en-gb"
+        ]
+      },
+      "source": "generated_localized",
+      "first_names_per_gender": 100,
+      "last_names_per_gender": 100,
+      "bios_per_gender": 12,
+      "username_templates_per_gender": 12
+    },
+    {
+      "iso_code": "IL",
+      "folder": "IL",
+      "label": "🇮🇱 Израиль",
+      "languages": [
+        "he",
+        "ar",
+        "en",
+        "apc",
+        "ru"
+      ],
+      "name_locales": {
+        "faker": [
+          "he_IL",
+          "ar_AA",
+          "en_GB",
+          "ru_RU"
+        ],
+        "mimesis": [
+          "ar-ae",
+          "en-gb",
+          "ru"
+        ]
+      },
+      "source": "generated_localized",
+      "first_names_per_gender": 100,
+      "last_names_per_gender": 100,
+      "bios_per_gender": 12,
+      "username_templates_per_gender": 12
+    },
+    {
+      "iso_code": "IN",
+      "folder": "IN",
+      "label": "🇮🇳 Индия",
+      "languages": [
+        "hi",
+        "en",
+        "bn",
+        "te",
+        "mr"
+      ],
+      "name_locales": {
+        "faker": [
+          "en_IN",
+          "hi_IN",
+          "mr_IN",
+          "en_GB",
+          "bn_BD"
+        ],
+        "mimesis": [
+          "en-gb"
+        ]
+      },
+      "source": "generated_localized",
+      "first_names_per_gender": 100,
+      "last_names_per_gender": 100,
+      "bios_per_gender": 12,
+      "username_templates_per_gender": 12
+    },
+    {
+      "iso_code": "ID",
+      "folder": "Indonesia",
+      "label": "🇮🇩 Индонезия",
+      "languages": [
+        "id",
+        "jv",
+        "su",
+        "mad"
+      ],
+      "name_locales": {
+        "faker": [
+          "id_ID"
+        ],
+        "mimesis": [
+          "en-gb"
+        ]
+      },
+      "source": "preserved_curated",
+      "first_names_per_gender": 100,
+      "last_names_per_gender": 100,
+      "bios_per_gender": 12,
+      "username_templates_per_gender": 12
+    },
+    {
+      "iso_code": "JO",
+      "folder": "JO",
+      "label": "🇯🇴 Иордания",
+      "languages": [
+        "ar",
+        "apc",
+        "en"
+      ],
+      "name_locales": {
+        "faker": [
+          "ar_JO",
+          "ar_AA",
+          "en_GB"
+        ],
+        "mimesis": [
+          "ar-jo",
+          "ar-ae",
+          "en-gb"
+        ]
+      },
+      "source": "generated_localized",
+      "first_names_per_gender": 100,
+      "last_names_per_gender": 100,
+      "bios_per_gender": 12,
+      "username_templates_per_gender": 12
+    },
+    {
+      "iso_code": "IQ",
+      "folder": "IQ",
+      "label": "🇮🇶 Ирак",
+      "languages": [
+        "ar",
+        "ckb",
+        "az",
+        "en"
+      ],
+      "name_locales": {
+        "faker": [
+          "ar_AA",
+          "az_AZ",
+          "en_GB"
+        ],
+        "mimesis": [
+          "ar-ae",
+          "az",
+          "en-gb"
+        ]
+      },
+      "source": "generated_localized",
+      "first_names_per_gender": 100,
+      "last_names_per_gender": 100,
+      "bios_per_gender": 12,
+      "username_templates_per_gender": 12
+    },
+    {
+      "iso_code": "IR",
+      "folder": "IR",
+      "label": "🇮🇷 Иран",
+      "languages": [
+        "fa",
+        "az",
+        "mzn"
+      ],
+      "name_locales": {
+        "faker": [
+          "fa_IR",
+          "az_AZ"
+        ],
+        "mimesis": [
+          "fa",
+          "az"
+        ]
+      },
+      "source": "generated_localized",
+      "first_names_per_gender": 100,
+      "last_names_per_gender": 100,
+      "bios_per_gender": 12,
+      "username_templates_per_gender": 12
+    },
+    {
+      "iso_code": "IE",
+      "folder": "IE",
+      "label": "🇮🇪 Ирландия",
+      "languages": [
+        "en",
+        "ga",
+        "fr"
+      ],
+      "name_locales": {
+        "faker": [
+          "en_IE",
+          "ga_IE",
+          "en_GB",
+          "fr_FR"
+        ],
+        "mimesis": [
+          "en-gb",
+          "fr"
+        ]
+      },
+      "source": "generated_localized",
+      "first_names_per_gender": 100,
+      "last_names_per_gender": 100,
+      "bios_per_gender": 12,
+      "username_templates_per_gender": 12
+    },
+    {
+      "iso_code": "IS",
+      "folder": "IS",
+      "label": "🇮🇸 Исландия",
+      "languages": [
+        "is"
+      ],
+      "name_locales": {
+        "faker": [
+          "is_IS"
+        ],
+        "mimesis": [
+          "is"
+        ]
+      },
+      "source": "generated_localized",
+      "first_names_per_gender": 100,
+      "last_names_per_gender": 100,
+      "bios_per_gender": 12,
+      "username_templates_per_gender": 12
+    },
+    {
+      "iso_code": "ES",
+      "folder": "ES",
+      "label": "🇪🇸 Испания",
+      "languages": [
+        "es",
+        "ca",
+        "gl",
+        "eu",
+        "ast"
+      ],
+      "name_locales": {
+        "faker": [
+          "es_ES",
+          "es"
+        ],
+        "mimesis": [
+          "es"
+        ]
+      },
+      "source": "generated_localized",
+      "first_names_per_gender": 100,
+      "last_names_per_gender": 100,
+      "bios_per_gender": 12,
+      "username_templates_per_gender": 12
+    },
+    {
+      "iso_code": "IT",
+      "folder": "IT",
+      "label": "🇮🇹 Италия",
+      "languages": [
+        "it",
+        "fr",
+        "vec",
+        "en",
+        "lmo"
+      ],
+      "name_locales": {
+        "faker": [
+          "it_IT",
+          "fr_FR",
+          "en_GB"
+        ],
+        "mimesis": [
+          "it",
+          "fr",
+          "en-gb"
+        ]
+      },
+      "source": "generated_localized",
+      "first_names_per_gender": 100,
+      "last_names_per_gender": 100,
+      "bios_per_gender": 12,
+      "username_templates_per_gender": 12
+    },
+    {
+      "iso_code": "YE",
+      "folder": "YE",
+      "label": "🇾🇪 Йемен",
+      "languages": [
+        "ar",
+        "en"
+      ],
+      "name_locales": {
+        "faker": [
+          "ar_AA",
+          "en_GB"
+        ],
+        "mimesis": [
+          "ar-ye",
+          "ar-ae",
+          "en-gb"
+        ]
+      },
+      "source": "generated_localized",
+      "first_names_per_gender": 100,
+      "last_names_per_gender": 100,
+      "bios_per_gender": 12,
+      "username_templates_per_gender": 12
+    },
+    {
+      "iso_code": "KZ",
+      "folder": "Kazakhstan",
+      "label": "🇰🇿 Казахстан",
+      "languages": [
+        "ru",
+        "kk",
+        "en",
+        "de"
+      ],
+      "name_locales": {
+        "faker": [
+          "ru_RU",
+          "en_GB",
+          "de_DE"
+        ],
+        "mimesis": [
+          "ru",
+          "kk",
+          "en-gb",
+          "de"
+        ]
+      },
+      "source": "preserved_curated",
+      "first_names_per_gender": 100,
+      "last_names_per_gender": 100,
+      "bios_per_gender": 12,
+      "username_templates_per_gender": 12
+    },
+    {
+      "iso_code": "KY",
+      "folder": "KY",
+      "label": "🇰🇾 Каймановы острова",
+      "languages": [
+        "en"
+      ],
+      "name_locales": {
+        "faker": [
+          "en_GB"
+        ],
+        "mimesis": [
+          "en-gb"
+        ]
+      },
+      "source": "generated_localized",
+      "first_names_per_gender": 100,
+      "last_names_per_gender": 100,
+      "bios_per_gender": 12,
+      "username_templates_per_gender": 12
+    },
+    {
+      "iso_code": "KH",
+      "folder": "KH",
+      "label": "🇰🇭 Камбоджа",
+      "languages": [
+        "km"
+      ],
+      "name_locales": {
+        "faker": [
+          "th_TH"
+        ],
+        "mimesis": [
+          "en-gb"
+        ]
+      },
+      "source": "generated_localized",
+      "first_names_per_gender": 100,
+      "last_names_per_gender": 100,
+      "bios_per_gender": 12,
+      "username_templates_per_gender": 12
+    },
+    {
+      "iso_code": "CM",
+      "folder": "CM",
+      "label": "🇨🇲 Камерун",
+      "languages": [
+        "fr",
+        "en"
+      ],
+      "name_locales": {
+        "faker": [
+          "fr_FR",
+          "en_GB"
+        ],
+        "mimesis": [
+          "fr",
+          "en-gb"
+        ]
+      },
+      "source": "generated_localized",
+      "first_names_per_gender": 100,
+      "last_names_per_gender": 100,
+      "bios_per_gender": 12,
+      "username_templates_per_gender": 12
+    },
+    {
+      "iso_code": "CA",
+      "folder": "Canada",
+      "label": "🇨🇦 Канада",
+      "languages": [
+        "en",
+        "fr",
+        "iu",
+        "crk",
+        "chp"
+      ],
+      "name_locales": {
+        "faker": [
+          "en_CA",
+          "fr_CA",
+          "en_GB",
+          "fr_FR"
+        ],
+        "mimesis": [
+          "en-ca",
+          "en-gb",
+          "fr"
+        ]
+      },
+      "source": "preserved_curated",
+      "first_names_per_gender": 100,
+      "last_names_per_gender": 100,
+      "bios_per_gender": 12,
+      "username_templates_per_gender": 12
+    },
+    {
+      "iso_code": "QA",
+      "folder": "QA",
+      "label": "🇶🇦 Катар",
+      "languages": [
+        "ar",
+        "fa"
+      ],
+      "name_locales": {
+        "faker": [
+          "ar_AA",
+          "fa_IR"
+        ],
+        "mimesis": [
+          "ar-qa",
+          "ar-ae",
+          "fa"
+        ]
+      },
+      "source": "generated_localized",
+      "first_names_per_gender": 100,
+      "last_names_per_gender": 100,
+      "bios_per_gender": 12,
+      "username_templates_per_gender": 12
+    },
+    {
+      "iso_code": "KE",
+      "folder": "KE",
+      "label": "🇰🇪 Кения",
+      "languages": [
+        "sw",
+        "en",
+        "ki",
+        "luy",
+        "luo"
+      ],
+      "name_locales": {
+        "faker": [
+          "en_KE",
+          "sw",
+          "en_GB"
+        ],
+        "mimesis": [
+          "en-gb"
+        ]
+      },
+      "source": "generated_localized",
+      "first_names_per_gender": 100,
+      "last_names_per_gender": 100,
+      "bios_per_gender": 12,
+      "username_templates_per_gender": 12
+    },
+    {
+      "iso_code": "CY",
+      "folder": "CY",
+      "label": "🇨🇾 Кипр",
+      "languages": [
+        "el",
+        "tr",
+        "en",
+        "fr"
+      ],
+      "name_locales": {
+        "faker": [
+          "el_CY",
+          "el_GR",
+          "tr_TR",
+          "en_GB",
+          "fr_FR"
+        ],
+        "mimesis": [
+          "el",
+          "tr",
+          "en-gb",
+          "fr"
+        ]
+      },
+      "source": "generated_localized",
+      "first_names_per_gender": 100,
+      "last_names_per_gender": 100,
+      "bios_per_gender": 12,
+      "username_templates_per_gender": 12
+    },
+    {
+      "iso_code": "KG",
+      "folder": "KG",
+      "label": "🇰🇬 Киргизстан",
+      "languages": [
+        "ky",
+        "ru"
+      ],
+      "name_locales": {
+        "faker": [
+          "uz_UZ",
+          "ru_RU"
+        ],
+        "mimesis": [
+          "ru"
+        ]
+      },
+      "source": "generated_localized",
+      "first_names_per_gender": 100,
+      "last_names_per_gender": 100,
+      "bios_per_gender": 12,
+      "username_templates_per_gender": 12
+    },
+    {
+      "iso_code": "KI",
+      "folder": "KI",
+      "label": "🇰🇮 Кирибати",
+      "languages": [
+        "en",
+        "gil"
+      ],
+      "name_locales": {
+        "faker": [
+          "en_GB"
+        ],
+        "mimesis": [
+          "en-gb"
+        ]
+      },
+      "source": "generated_localized",
+      "first_names_per_gender": 100,
+      "last_names_per_gender": 100,
+      "bios_per_gender": 12,
+      "username_templates_per_gender": 12
+    },
+    {
+      "iso_code": "CN",
+      "folder": "CN",
+      "label": "🇨🇳 Китай",
+      "languages": [
+        "zh",
+        "ug",
+        "za",
+        "mn",
+        "bo"
+      ],
+      "name_locales": {
+        "faker": [
+          "zh_CN"
+        ],
+        "mimesis": [
+          "zh",
+          "kk"
+        ]
+      },
+      "source": "generated_localized",
+      "first_names_per_gender": 100,
+      "last_names_per_gender": 100,
+      "bios_per_gender": 12,
+      "username_templates_per_gender": 12
+    },
+    {
+      "iso_code": "CC",
+      "folder": "CC",
+      "label": "🇨🇨 Кокосовые острова",
+      "languages": [
+        "en",
+        "ms"
+      ],
+      "name_locales": {
+        "faker": [
+          "en_GB",
+          "id_ID"
+        ],
+        "mimesis": [
+          "en-gb"
+        ]
+      },
+      "source": "generated_localized",
+      "first_names_per_gender": 100,
+      "last_names_per_gender": 100,
+      "bios_per_gender": 12,
+      "username_templates_per_gender": 12
+    },
+    {
+      "iso_code": "CO",
+      "folder": "Colombia",
+      "label": "🇨🇴 Колумбия",
+      "languages": [
+        "es"
+      ],
+      "name_locales": {
+        "faker": [
+          "es_CO",
+          "es"
+        ],
+        "mimesis": [
+          "es"
+        ]
+      },
+      "source": "preserved_curated",
+      "first_names_per_gender": 100,
+      "last_names_per_gender": 100,
+      "bios_per_gender": 12,
+      "username_templates_per_gender": 12
+    },
+    {
+      "iso_code": "KM",
+      "folder": "KM",
+      "label": "🇰🇲 Коморос",
+      "languages": [
+        "ar",
+        "zdj",
+        "wni",
+        "fr"
+      ],
+      "name_locales": {
+        "faker": [
+          "ar_AA",
+          "fr_FR"
+        ],
+        "mimesis": [
+          "ar-ae",
+          "fr"
+        ]
+      },
+      "source": "generated_localized",
+      "first_names_per_gender": 100,
+      "last_names_per_gender": 100,
+      "bios_per_gender": 12,
+      "username_templates_per_gender": 12
+    },
+    {
+      "iso_code": "CG",
+      "folder": "CG",
+      "label": "🇨🇬 Конго",
+      "languages": [
+        "fr"
+      ],
+      "name_locales": {
+        "faker": [
+          "fr_FR"
+        ],
+        "mimesis": [
+          "fr"
+        ]
+      },
+      "source": "generated_localized",
+      "first_names_per_gender": 100,
+      "last_names_per_gender": 100,
+      "bios_per_gender": 12,
+      "username_templates_per_gender": 12
+    },
+    {
+      "iso_code": "XK",
+      "folder": "XK",
+      "label": "🇽🇰 Косово",
+      "languages": [
+        "sq",
+        "sr",
+        "aln"
+      ],
+      "name_locales": {
+        "faker": [
+          "sq_AL",
+          "sr_BA"
+        ],
+        "mimesis": [
+          "en-gb"
+        ]
+      },
+      "source": "generated_localized",
+      "first_names_per_gender": 100,
+      "last_names_per_gender": 100,
+      "bios_per_gender": 12,
+      "username_templates_per_gender": 12
+    },
+    {
+      "iso_code": "CR",
+      "folder": "CR",
+      "label": "🇨🇷 Коста-Рика",
+      "languages": [
+        "es"
+      ],
+      "name_locales": {
+        "faker": [
+          "es"
+        ],
+        "mimesis": [
+          "es"
+        ]
+      },
+      "source": "generated_localized",
+      "first_names_per_gender": 100,
+      "last_names_per_gender": 100,
+      "bios_per_gender": 12,
+      "username_templates_per_gender": 12
+    },
+    {
+      "iso_code": "CI",
+      "folder": "CI",
+      "label": "🇨🇮 Кот-д'Ивуар",
+      "languages": [
+        "fr",
+        "bci"
+      ],
+      "name_locales": {
+        "faker": [
+          "fr_FR"
+        ],
+        "mimesis": [
+          "fr"
+        ]
+      },
+      "source": "generated_localized",
+      "first_names_per_gender": 100,
+      "last_names_per_gender": 100,
+      "bios_per_gender": 12,
+      "username_templates_per_gender": 12
+    },
+    {
+      "iso_code": "CU",
+      "folder": "CU",
+      "label": "🇨🇺 Куба",
+      "languages": [
+        "es"
+      ],
+      "name_locales": {
+        "faker": [
+          "es"
+        ],
+        "mimesis": [
+          "es"
+        ]
+      },
+      "source": "generated_localized",
+      "first_names_per_gender": 100,
+      "last_names_per_gender": 100,
+      "bios_per_gender": 12,
+      "username_templates_per_gender": 12
+    },
+    {
+      "iso_code": "KW",
+      "folder": "KW",
+      "label": "🇰🇼 Кувейт",
+      "languages": [
+        "ar"
+      ],
+      "name_locales": {
+        "faker": [
+          "ar_AA"
+        ],
+        "mimesis": [
+          "ar-kw",
+          "ar-ae"
+        ]
+      },
+      "source": "generated_localized",
+      "first_names_per_gender": 100,
+      "last_names_per_gender": 100,
+      "bios_per_gender": 12,
+      "username_templates_per_gender": 12
+    },
+    {
+      "iso_code": "CW",
+      "folder": "CW",
+      "label": "🇨🇼 Кюрасао",
+      "languages": [
+        "pap",
+        "nl"
+      ],
+      "name_locales": {
+        "faker": [
+          "nl_NL"
+        ],
+        "mimesis": [
+          "nl"
+        ]
+      },
+      "source": "generated_localized",
+      "first_names_per_gender": 100,
+      "last_names_per_gender": 100,
+      "bios_per_gender": 12,
+      "username_templates_per_gender": 12
+    },
+    {
+      "iso_code": "LA",
+      "folder": "LA",
+      "label": "🇱🇦 Лаос",
+      "languages": [
+        "lo",
+        "kjg"
+      ],
+      "name_locales": {
+        "faker": [
+          "th_TH"
+        ],
+        "mimesis": [
+          "en-gb"
+        ]
+      },
+      "source": "generated_localized",
+      "first_names_per_gender": 100,
+      "last_names_per_gender": 100,
+      "bios_per_gender": 12,
+      "username_templates_per_gender": 12
+    },
+    {
+      "iso_code": "LV",
+      "folder": "LV",
+      "label": "🇱🇻 Латвия",
+      "languages": [
+        "lv",
+        "en",
+        "ru",
+        "ltg"
+      ],
+      "name_locales": {
+        "faker": [
+          "lv_LV",
+          "en_GB",
+          "ru_RU"
+        ],
+        "mimesis": [
+          "en-gb",
+          "ru"
+        ]
+      },
+      "source": "generated_localized",
+      "first_names_per_gender": 100,
+      "last_names_per_gender": 100,
+      "bios_per_gender": 12,
+      "username_templates_per_gender": 12
+    },
+    {
+      "iso_code": "LS",
+      "folder": "LS",
+      "label": "🇱🇸 Лесото",
+      "languages": [
+        "st",
+        "en",
+        "zu"
+      ],
+      "name_locales": {
+        "faker": [
+          "zu_ZA",
+          "en_GB"
+        ],
+        "mimesis": [
+          "en-gb"
+        ]
+      },
+      "source": "generated_localized",
+      "first_names_per_gender": 100,
+      "last_names_per_gender": 100,
+      "bios_per_gender": 12,
+      "username_templates_per_gender": 12
+    },
+    {
+      "iso_code": "LR",
+      "folder": "LR",
+      "label": "🇱🇷 Либерия",
+      "languages": [
+        "en",
+        "kpe"
+      ],
+      "name_locales": {
+        "faker": [
+          "en_GB"
+        ],
+        "mimesis": [
+          "en-gb"
+        ]
+      },
+      "source": "generated_localized",
+      "first_names_per_gender": 100,
+      "last_names_per_gender": 100,
+      "bios_per_gender": 12,
+      "username_templates_per_gender": 12
+    },
+    {
+      "iso_code": "LB",
+      "folder": "LB",
+      "label": "🇱🇧 Ливан",
+      "languages": [
+        "ar",
+        "apc",
+        "en",
+        "fr",
+        "hy"
+      ],
+      "name_locales": {
+        "faker": [
+          "ar_AA",
+          "en_GB",
+          "fr_FR",
+          "hy_AM"
+        ],
+        "mimesis": [
+          "ar-ae",
+          "en-gb",
+          "fr"
+        ]
+      },
+      "source": "generated_localized",
+      "first_names_per_gender": 100,
+      "last_names_per_gender": 100,
+      "bios_per_gender": 12,
+      "username_templates_per_gender": 12
+    },
+    {
+      "iso_code": "LY",
+      "folder": "LY",
+      "label": "🇱🇾 Ливия",
+      "languages": [
+        "ar"
+      ],
+      "name_locales": {
+        "faker": [
+          "ar_AA"
+        ],
+        "mimesis": [
+          "ar-ae"
+        ]
+      },
+      "source": "generated_localized",
+      "first_names_per_gender": 100,
+      "last_names_per_gender": 100,
+      "bios_per_gender": 12,
+      "username_templates_per_gender": 12
+    },
+    {
+      "iso_code": "LT",
+      "folder": "LT",
+      "label": "🇱🇹 Литва",
+      "languages": [
+        "lt",
+        "ru",
+        "en",
+        "de"
+      ],
+      "name_locales": {
+        "faker": [
+          "lt_LT",
+          "ru_RU",
+          "en_GB",
+          "de_DE"
+        ],
+        "mimesis": [
+          "ru",
+          "en-gb",
+          "de"
+        ]
+      },
+      "source": "generated_localized",
+      "first_names_per_gender": 100,
+      "last_names_per_gender": 100,
+      "bios_per_gender": 12,
+      "username_templates_per_gender": 12
+    },
+    {
+      "iso_code": "LI",
+      "folder": "LI",
+      "label": "🇱🇮 Лихтенштейн",
+      "languages": [
+        "de",
+        "gsw"
+      ],
+      "name_locales": {
+        "faker": [
+          "de_LI",
+          "de_DE"
+        ],
+        "mimesis": [
+          "de"
+        ]
+      },
+      "source": "generated_localized",
+      "first_names_per_gender": 100,
+      "last_names_per_gender": 100,
+      "bios_per_gender": 12,
+      "username_templates_per_gender": 12
+    },
+    {
+      "iso_code": "LU",
+      "folder": "LU",
+      "label": "🇱🇺 Люксембург",
+      "languages": [
+        "fr",
+        "lb",
+        "de",
+        "en",
+        "pt"
+      ],
+      "name_locales": {
+        "faker": [
+          "de_LU",
+          "lb_LU",
+          "fr_FR",
+          "de_DE",
+          "en_GB",
+          "pt_PT"
+        ],
+        "mimesis": [
+          "fr",
+          "de",
+          "en-gb",
+          "pt"
+        ]
+      },
+      "source": "generated_localized",
+      "first_names_per_gender": 100,
+      "last_names_per_gender": 100,
+      "bios_per_gender": 12,
+      "username_templates_per_gender": 12
+    },
+    {
+      "iso_code": "MU",
+      "folder": "MU",
+      "label": "🇲🇺 Маврикий",
+      "languages": [
+        "fr",
+        "en",
+        "mfe",
+        "bho",
+        "ur"
+      ],
+      "name_locales": {
+        "faker": [
+          "fr_FR",
+          "en_GB",
+          "fa_IR"
+        ],
+        "mimesis": [
+          "fr",
+          "en-gb",
+          "fa"
+        ]
+      },
+      "source": "generated_localized",
+      "first_names_per_gender": 100,
+      "last_names_per_gender": 100,
+      "bios_per_gender": 12,
+      "username_templates_per_gender": 12
+    },
+    {
+      "iso_code": "MR",
+      "folder": "MR",
+      "label": "🇲🇷 Мавритания",
+      "languages": [
+        "ar",
+        "fr",
+        "ff"
+      ],
+      "name_locales": {
+        "faker": [
+          "ar_AA",
+          "fr_FR"
+        ],
+        "mimesis": [
+          "ar-ae",
+          "fr"
+        ]
+      },
+      "source": "generated_localized",
+      "first_names_per_gender": 100,
+      "last_names_per_gender": 100,
+      "bios_per_gender": 12,
+      "username_templates_per_gender": 12
+    },
+    {
+      "iso_code": "MG",
+      "folder": "MG",
+      "label": "🇲🇬 Мадагаскар",
+      "languages": [
+        "mg",
+        "fr",
+        "en"
+      ],
+      "name_locales": {
+        "faker": [
+          "fr_FR",
+          "en_GB"
+        ],
+        "mimesis": [
+          "fr",
+          "en-gb"
+        ]
+      },
+      "source": "generated_localized",
+      "first_names_per_gender": 100,
+      "last_names_per_gender": 100,
+      "bios_per_gender": 12,
+      "username_templates_per_gender": 12
+    },
+    {
+      "iso_code": "YT",
+      "folder": "YT",
+      "label": "🇾🇹 Майотте",
+      "languages": [
+        "fr",
+        "swb",
+        "buc"
+      ],
+      "name_locales": {
+        "faker": [
+          "fr_FR"
+        ],
+        "mimesis": [
+          "fr"
+        ]
+      },
+      "source": "generated_localized",
+      "first_names_per_gender": 100,
+      "last_names_per_gender": 100,
+      "bios_per_gender": 12,
+      "username_templates_per_gender": 12
+    },
+    {
+      "iso_code": "MO",
+      "folder": "MO",
+      "label": "🇲🇴 Макао",
+      "languages": [
+        "zh",
+        "yue",
+        "pt",
+        "en"
+      ],
+      "name_locales": {
+        "faker": [
+          "zh_CN",
+          "pt_PT",
+          "en_GB"
+        ],
+        "mimesis": [
+          "zh",
+          "pt",
+          "en-gb"
+        ]
+      },
+      "source": "generated_localized",
+      "first_names_per_gender": 100,
+      "last_names_per_gender": 100,
+      "bios_per_gender": 12,
+      "username_templates_per_gender": 12
+    },
+    {
+      "iso_code": "MK",
+      "folder": "MK",
+      "label": "🇲🇰 Македония",
+      "languages": [
+        "mk",
+        "sq"
+      ],
+      "name_locales": {
+        "faker": [
+          "mk_MK",
+          "sq_AL"
+        ],
+        "mimesis": [
+          "en-gb"
+        ]
+      },
+      "source": "generated_localized",
+      "first_names_per_gender": 100,
+      "last_names_per_gender": 100,
+      "bios_per_gender": 12,
+      "username_templates_per_gender": 12
+    },
+    {
+      "iso_code": "MW",
+      "folder": "MW",
+      "label": "🇲🇼 Малави",
+      "languages": [
+        "en",
+        "ny",
+        "tum"
+      ],
+      "name_locales": {
+        "faker": [
+          "en_GB",
+          "sw"
+        ],
+        "mimesis": [
+          "en-gb"
+        ]
+      },
+      "source": "generated_localized",
+      "first_names_per_gender": 100,
+      "last_names_per_gender": 100,
+      "bios_per_gender": 12,
+      "username_templates_per_gender": 12
+    },
+    {
+      "iso_code": "MY",
+      "folder": "MY",
+      "label": "🇲🇾 Малайзия",
+      "languages": [
+        "ms",
+        "en",
+        "zh"
+      ],
+      "name_locales": {
+        "faker": [
+          "id_ID",
+          "en_GB",
+          "zh_CN"
+        ],
+        "mimesis": [
+          "en-gb",
+          "zh"
+        ]
+      },
+      "source": "generated_localized",
+      "first_names_per_gender": 100,
+      "last_names_per_gender": 100,
+      "bios_per_gender": 12,
+      "username_templates_per_gender": 12
+    },
+    {
+      "iso_code": "ML",
+      "folder": "ML",
+      "label": "🇲🇱 Мали",
+      "languages": [
+        "fr",
+        "bm",
+        "ffm",
+        "snk",
+        "mwk"
+      ],
+      "name_locales": {
+        "faker": [
+          "fr_FR"
+        ],
+        "mimesis": [
+          "fr"
+        ]
+      },
+      "source": "generated_localized",
+      "first_names_per_gender": 100,
+      "last_names_per_gender": 100,
+      "bios_per_gender": 12,
+      "username_templates_per_gender": 12
+    },
+    {
+      "iso_code": "MV",
+      "folder": "MV",
+      "label": "🇲🇻 Мальдивы",
+      "languages": [
+        "dv",
+        "en"
+      ],
+      "name_locales": {
+        "faker": [
+          "ar_AA",
+          "en_GB"
+        ],
+        "mimesis": [
+          "ar-ae",
+          "en-gb"
+        ]
+      },
+      "source": "generated_localized",
+      "first_names_per_gender": 100,
+      "last_names_per_gender": 100,
+      "bios_per_gender": 12,
+      "username_templates_per_gender": 12
+    },
+    {
+      "iso_code": "MT",
+      "folder": "MT",
+      "label": "🇲🇹 Мальта",
+      "languages": [
+        "mt",
+        "en",
+        "it",
+        "fr"
+      ],
+      "name_locales": {
+        "faker": [
+          "mt_MT",
+          "en_GB",
+          "it_IT",
+          "fr_FR"
+        ],
+        "mimesis": [
+          "en-gb",
+          "it",
+          "fr"
+        ]
+      },
+      "source": "generated_localized",
+      "first_names_per_gender": 100,
+      "last_names_per_gender": 100,
+      "bios_per_gender": 12,
+      "username_templates_per_gender": 12
+    },
+    {
+      "iso_code": "MA",
+      "folder": "MA",
+      "label": "🇲🇦 Марокко",
+      "languages": [
+        "ar",
+        "fr",
+        "tzm",
+        "ary",
+        "zgh"
+      ],
+      "name_locales": {
+        "faker": [
+          "ar_AA",
+          "fr_FR"
+        ],
+        "mimesis": [
+          "ar-ma",
+          "ar-ae",
+          "fr"
+        ]
+      },
+      "source": "generated_localized",
+      "first_names_per_gender": 100,
+      "last_names_per_gender": 100,
+      "bios_per_gender": 12,
+      "username_templates_per_gender": 12
+    },
+    {
+      "iso_code": "MQ",
+      "folder": "MQ",
+      "label": "🇲🇶 Мартиника",
+      "languages": [
+        "fr"
+      ],
+      "name_locales": {
+        "faker": [
+          "fr_FR"
+        ],
+        "mimesis": [
+          "fr"
+        ]
+      },
+      "source": "generated_localized",
+      "first_names_per_gender": 100,
+      "last_names_per_gender": 100,
+      "bios_per_gender": 12,
+      "username_templates_per_gender": 12
+    },
+    {
+      "iso_code": "MH",
+      "folder": "MH",
+      "label": "🇲🇭 Маршалловы острова",
+      "languages": [
+        "en",
+        "mh"
+      ],
+      "name_locales": {
+        "faker": [
+          "en_GB"
+        ],
+        "mimesis": [
+          "en-gb"
+        ]
+      },
+      "source": "generated_localized",
+      "first_names_per_gender": 100,
+      "last_names_per_gender": 100,
+      "bios_per_gender": 12,
+      "username_templates_per_gender": 12
+    },
+    {
+      "iso_code": "MX",
+      "folder": "MX",
+      "label": "🇲🇽 Мексика",
+      "languages": [
+        "es",
+        "en"
+      ],
+      "name_locales": {
+        "faker": [
+          "es_MX",
+          "es",
+          "en_GB"
+        ],
+        "mimesis": [
+          "es-mx",
+          "es",
+          "en-gb"
+        ]
+      },
+      "source": "generated_localized",
+      "first_names_per_gender": 100,
+      "last_names_per_gender": 100,
+      "bios_per_gender": 12,
+      "username_templates_per_gender": 12
+    },
+    {
+      "iso_code": "FM",
+      "folder": "FM",
+      "label": "🇫🇲 Микронезия",
+      "languages": [
+        "en",
+        "chk",
+        "pon",
+        "kos",
+        "yap"
+      ],
+      "name_locales": {
+        "faker": [
+          "en_GB"
+        ],
+        "mimesis": [
+          "en-gb"
+        ]
+      },
+      "source": "generated_localized",
+      "first_names_per_gender": 100,
+      "last_names_per_gender": 100,
+      "bios_per_gender": 12,
+      "username_templates_per_gender": 12
+    },
+    {
+      "iso_code": "MZ",
+      "folder": "MZ",
+      "label": "🇲🇿 Мозамбик",
+      "languages": [
+        "pt",
+        "vmw",
+        "ndc",
+        "ts",
+        "ngl"
+      ],
+      "name_locales": {
+        "faker": [
+          "pt_PT",
+          "zu_ZA"
+        ],
+        "mimesis": [
+          "pt"
+        ]
+      },
+      "source": "generated_localized",
+      "first_names_per_gender": 100,
+      "last_names_per_gender": 100,
+      "bios_per_gender": 12,
+      "username_templates_per_gender": 12
+    },
+    {
+      "iso_code": "MD",
+      "folder": "Moldova",
+      "label": "🇲🇩 Молдова",
+      "languages": [
+        "ro",
+        "uk",
+        "bg"
+      ],
+      "name_locales": {
+        "faker": [
+          "ro_RO",
+          "uk_UA",
+          "bg_BG"
+        ],
+        "mimesis": [
+          "uk"
+        ]
+      },
+      "source": "preserved_curated",
+      "first_names_per_gender": 100,
+      "last_names_per_gender": 100,
+      "bios_per_gender": 12,
+      "username_templates_per_gender": 12
+    },
+    {
+      "iso_code": "MC",
+      "folder": "MC",
+      "label": "🇲🇨 Монако",
+      "languages": [
+        "fr"
+      ],
+      "name_locales": {
+        "faker": [
+          "fr_FR"
+        ],
+        "mimesis": [
+          "fr"
+        ]
+      },
+      "source": "generated_localized",
+      "first_names_per_gender": 100,
+      "last_names_per_gender": 100,
+      "bios_per_gender": 12,
+      "username_templates_per_gender": 12
+    },
+    {
+      "iso_code": "MN",
+      "folder": "MN",
+      "label": "🇲🇳 Монголия",
+      "languages": [
+        "mn",
+        "kk"
+      ],
+      "name_locales": {
+        "faker": [
+          "en_GB"
+        ],
+        "mimesis": [
+          "kk"
+        ]
+      },
+      "source": "generated_localized",
+      "first_names_per_gender": 100,
+      "last_names_per_gender": 100,
+      "bios_per_gender": 12,
+      "username_templates_per_gender": 12
+    },
+    {
+      "iso_code": "MS",
+      "folder": "MS",
+      "label": "🇲🇸 Монтсерат",
+      "languages": [
+        "en"
+      ],
+      "name_locales": {
+        "faker": [
+          "en_MS",
+          "en_GB"
+        ],
+        "mimesis": [
+          "en-gb"
+        ]
+      },
+      "source": "generated_localized",
+      "first_names_per_gender": 100,
+      "last_names_per_gender": 100,
+      "bios_per_gender": 12,
+      "username_templates_per_gender": 12
+    },
+    {
+      "iso_code": "MM",
+      "folder": "MM",
+      "label": "🇲🇲 Мьянма",
+      "languages": [
+        "my",
+        "shn"
+      ],
+      "name_locales": {
+        "faker": [
+          "th_TH"
+        ],
+        "mimesis": [
+          "en-gb"
+        ]
+      },
+      "source": "generated_localized",
+      "first_names_per_gender": 100,
+      "last_names_per_gender": 100,
+      "bios_per_gender": 12,
+      "username_templates_per_gender": 12
+    },
+    {
+      "iso_code": "NA",
+      "folder": "NA",
+      "label": "🇳🇦 Намибия",
+      "languages": [
+        "en",
+        "af",
+        "kj",
+        "ng",
+        "naq"
+      ],
+      "name_locales": {
+        "faker": [
+          "en_GB"
+        ],
+        "mimesis": [
+          "en-gb"
+        ]
+      },
+      "source": "generated_localized",
+      "first_names_per_gender": 100,
+      "last_names_per_gender": 100,
+      "bios_per_gender": 12,
+      "username_templates_per_gender": 12
+    },
+    {
+      "iso_code": "NR",
+      "folder": "NR",
+      "label": "🇳🇷 Науру",
+      "languages": [
+        "en",
+        "na"
+      ],
+      "name_locales": {
+        "faker": [
+          "en_GB"
+        ],
+        "mimesis": [
+          "en-gb"
+        ]
+      },
+      "source": "generated_localized",
+      "first_names_per_gender": 100,
+      "last_names_per_gender": 100,
+      "bios_per_gender": 12,
+      "username_templates_per_gender": 12
+    },
+    {
+      "iso_code": "NP",
+      "folder": "NP",
+      "label": "🇳🇵 Непал",
+      "languages": [
+        "ne",
+        "mai",
+        "bho"
+      ],
+      "name_locales": {
+        "faker": [
+          "ne_NP"
+        ],
+        "mimesis": [
+          "en-gb"
+        ]
+      },
+      "source": "generated_localized",
+      "first_names_per_gender": 100,
+      "last_names_per_gender": 100,
+      "bios_per_gender": 12,
+      "username_templates_per_gender": 12
+    },
+    {
+      "iso_code": "NE",
+      "folder": "NE",
+      "label": "🇳🇪 Нигер",
+      "languages": [
+        "fr",
+        "ha",
+        "dje",
+        "fuq",
+        "tmh"
+      ],
+      "name_locales": {
+        "faker": [
+          "fr_FR",
+          "ha_NG"
+        ],
+        "mimesis": [
+          "fr"
+        ]
+      },
+      "source": "generated_localized",
+      "first_names_per_gender": 100,
+      "last_names_per_gender": 100,
+      "bios_per_gender": 12,
+      "username_templates_per_gender": 12
+    },
+    {
+      "iso_code": "NG",
+      "folder": "NG",
+      "label": "🇳🇬 Нигерия",
+      "languages": [
+        "en",
+        "yo",
+        "pcm",
+        "ha",
+        "ig"
+      ],
+      "name_locales": {
+        "faker": [
+          "en_NG",
+          "ha_NG",
+          "ig_NG",
+          "yo_NG",
+          "en_GB"
+        ],
+        "mimesis": [
+          "en-gb"
+        ]
+      },
+      "source": "generated_localized",
+      "first_names_per_gender": 100,
+      "last_names_per_gender": 100,
+      "bios_per_gender": 12,
+      "username_templates_per_gender": 12
+    },
+    {
+      "iso_code": "NL",
+      "folder": "NL",
+      "label": "🇳🇱 Нидерланды",
+      "languages": [
+        "nl",
+        "fy",
+        "en",
+        "de",
+        "fr"
+      ],
+      "name_locales": {
+        "faker": [
+          "nl_NL",
+          "en_GB",
+          "de_DE",
+          "fr_FR"
+        ],
+        "mimesis": [
+          "nl",
+          "en-gb",
+          "de",
+          "fr"
+        ]
+      },
+      "source": "generated_localized",
+      "first_names_per_gender": 100,
+      "last_names_per_gender": 100,
+      "bios_per_gender": 12,
+      "username_templates_per_gender": 12
+    },
+    {
+      "iso_code": "NI",
+      "folder": "NI",
+      "label": "🇳🇮 Никарагуа",
+      "languages": [
+        "es"
+      ],
+      "name_locales": {
+        "faker": [
+          "es"
+        ],
+        "mimesis": [
+          "es"
+        ]
+      },
+      "source": "generated_localized",
+      "first_names_per_gender": 100,
+      "last_names_per_gender": 100,
+      "bios_per_gender": 12,
+      "username_templates_per_gender": 12
+    },
+    {
+      "iso_code": "NU",
+      "folder": "NU",
+      "label": "🇳🇺 Нию",
+      "languages": [
+        "en",
+        "niu"
+      ],
+      "name_locales": {
+        "faker": [
+          "en_GB"
+        ],
+        "mimesis": [
+          "en-gb"
+        ]
+      },
+      "source": "generated_localized",
+      "first_names_per_gender": 100,
+      "last_names_per_gender": 100,
+      "bios_per_gender": 12,
+      "username_templates_per_gender": 12
+    },
+    {
+      "iso_code": "NZ",
+      "folder": "NZ",
+      "label": "🇳🇿 Новая Зеландия",
+      "languages": [
+        "en",
+        "mi"
+      ],
+      "name_locales": {
+        "faker": [
+          "en_NZ",
+          "en_GB"
+        ],
+        "mimesis": [
+          "en-gb"
+        ]
+      },
+      "source": "generated_localized",
+      "first_names_per_gender": 100,
+      "last_names_per_gender": 100,
+      "bios_per_gender": 12,
+      "username_templates_per_gender": 12
+    },
+    {
+      "iso_code": "NC",
+      "folder": "NC",
+      "label": "🇳🇨 Новая Каледония",
+      "languages": [
+        "fr"
+      ],
+      "name_locales": {
+        "faker": [
+          "fr_FR"
+        ],
+        "mimesis": [
+          "fr"
+        ]
+      },
+      "source": "generated_localized",
+      "first_names_per_gender": 100,
+      "last_names_per_gender": 100,
+      "bios_per_gender": 12,
+      "username_templates_per_gender": 12
+    },
+    {
+      "iso_code": "NO",
+      "folder": "NO",
+      "label": "🇳🇴 Норвегия",
+      "languages": [
+        "nb",
+        "no",
+        "nn",
+        "se"
+      ],
+      "name_locales": {
+        "faker": [
+          "no_NO"
+        ],
+        "mimesis": [
+          "no"
+        ]
+      },
+      "source": "generated_localized",
+      "first_names_per_gender": 100,
+      "last_names_per_gender": 100,
+      "bios_per_gender": 12,
+      "username_templates_per_gender": 12
+    },
+    {
+      "iso_code": "AE",
+      "folder": "AE",
+      "label": "🇦🇪 Объединенные Арабские Эмираты",
+      "languages": [
+        "ar",
+        "en",
+        "ml"
+      ],
+      "name_locales": {
+        "faker": [
+          "ar_AE",
+          "ar_AA",
+          "en_GB"
+        ],
+        "mimesis": [
+          "ar-ae",
+          "en-gb"
+        ]
+      },
+      "source": "generated_localized",
+      "first_names_per_gender": 100,
+      "last_names_per_gender": 100,
+      "bios_per_gender": 12,
+      "username_templates_per_gender": 12
+    },
+    {
+      "iso_code": "OM",
+      "folder": "OM",
+      "label": "🇴🇲 Оман",
+      "languages": [
+        "ar"
+      ],
+      "name_locales": {
+        "faker": [
+          "ar_AA"
+        ],
+        "mimesis": [
+          "ar-om",
+          "ar-ae"
+        ]
+      },
+      "source": "generated_localized",
+      "first_names_per_gender": 100,
+      "last_names_per_gender": 100,
+      "bios_per_gender": 12,
+      "username_templates_per_gender": 12
+    },
+    {
+      "iso_code": "AC",
+      "folder": "AC",
+      "label": "🇦🇨 Остров Вознесения",
+      "languages": [
+        "en"
+      ],
+      "name_locales": {
+        "faker": [
+          "en_GB"
+        ],
+        "mimesis": [
+          "en-gb"
+        ]
+      },
+      "source": "generated_localized",
+      "first_names_per_gender": 100,
+      "last_names_per_gender": 100,
+      "bios_per_gender": 12,
+      "username_templates_per_gender": 12
+    },
+    {
+      "iso_code": "IM",
+      "folder": "IM",
+      "label": "🇮🇲 Остров Мэн",
+      "languages": [
+        "en",
+        "gv"
+      ],
+      "name_locales": {
+        "faker": [
+          "en_GB"
+        ],
+        "mimesis": [
+          "en-gb"
+        ]
+      },
+      "source": "generated_localized",
+      "first_names_per_gender": 100,
+      "last_names_per_gender": 100,
+      "bios_per_gender": 12,
+      "username_templates_per_gender": 12
+    },
+    {
+      "iso_code": "NF",
+      "folder": "NF",
+      "label": "🇳🇫 Остров Норфолк",
+      "languages": [
+        "en"
+      ],
+      "name_locales": {
+        "faker": [
+          "en_GB"
+        ],
+        "mimesis": [
+          "en-gb"
+        ]
+      },
+      "source": "generated_localized",
+      "first_names_per_gender": 100,
+      "last_names_per_gender": 100,
+      "bios_per_gender": 12,
+      "username_templates_per_gender": 12
+    },
+    {
+      "iso_code": "CX",
+      "folder": "CX",
+      "label": "🇨🇽 Остров Рождества",
+      "languages": [
+        "en"
+      ],
+      "name_locales": {
+        "faker": [
+          "en_GB"
+        ],
+        "mimesis": [
+          "en-gb"
+        ]
+      },
+      "source": "generated_localized",
+      "first_names_per_gender": 100,
+      "last_names_per_gender": 100,
+      "bios_per_gender": 12,
+      "username_templates_per_gender": 12
+    },
+    {
+      "iso_code": "SH",
+      "folder": "SH",
+      "label": "🇸🇭 Остров Святой Елены",
+      "languages": [
+        "en"
+      ],
+      "name_locales": {
+        "faker": [
+          "en_GB"
+        ],
+        "mimesis": [
+          "en-gb"
+        ]
+      },
+      "source": "generated_localized",
+      "first_names_per_gender": 100,
+      "last_names_per_gender": 100,
+      "bios_per_gender": 12,
+      "username_templates_per_gender": 12
+    },
+    {
+      "iso_code": "CK",
+      "folder": "CK",
+      "label": "🇨🇰 Острова Кука",
+      "languages": [
+        "en"
+      ],
+      "name_locales": {
+        "faker": [
+          "en_GB"
+        ],
+        "mimesis": [
+          "en-gb"
+        ]
+      },
+      "source": "generated_localized",
+      "first_names_per_gender": 100,
+      "last_names_per_gender": 100,
+      "bios_per_gender": 12,
+      "username_templates_per_gender": 12
+    },
+    {
+      "iso_code": "PK",
+      "folder": "PK",
+      "label": "🇵🇰 Пакистан",
+      "languages": [
+        "ur",
+        "en",
+        "pa",
+        "lah",
+        "ps"
+      ],
+      "name_locales": {
+        "faker": [
+          "en_PK",
+          "fa_IR",
+          "en_GB"
+        ],
+        "mimesis": [
+          "fa",
+          "en-gb"
+        ]
+      },
+      "source": "generated_localized",
+      "first_names_per_gender": 100,
+      "last_names_per_gender": 100,
+      "bios_per_gender": 12,
+      "username_templates_per_gender": 12
+    },
+    {
+      "iso_code": "PW",
+      "folder": "PW",
+      "label": "🇵🇼 Палау",
+      "languages": [
+        "pau",
+        "en"
+      ],
+      "name_locales": {
+        "faker": [
+          "en_GB"
+        ],
+        "mimesis": [
+          "en-gb"
+        ]
+      },
+      "source": "generated_localized",
+      "first_names_per_gender": 100,
+      "last_names_per_gender": 100,
+      "bios_per_gender": 12,
+      "username_templates_per_gender": 12
+    },
+    {
+      "iso_code": "PS",
+      "folder": "PS",
+      "label": "🇵🇸 Палестина",
+      "languages": [
+        "ar",
+        "apc"
+      ],
+      "name_locales": {
+        "faker": [
+          "ar_PS",
+          "ar_AA"
+        ],
+        "mimesis": [
+          "ar-ae"
+        ]
+      },
+      "source": "generated_localized",
+      "first_names_per_gender": 100,
+      "last_names_per_gender": 100,
+      "bios_per_gender": 12,
+      "username_templates_per_gender": 12
+    },
+    {
+      "iso_code": "PA",
+      "folder": "PA",
+      "label": "🇵🇦 Панама",
+      "languages": [
+        "es",
+        "en"
+      ],
+      "name_locales": {
+        "faker": [
+          "es",
+          "en_GB"
+        ],
+        "mimesis": [
+          "es",
+          "en-gb"
+        ]
+      },
+      "source": "generated_localized",
+      "first_names_per_gender": 100,
+      "last_names_per_gender": 100,
+      "bios_per_gender": 12,
+      "username_templates_per_gender": 12
+    },
+    {
+      "iso_code": "PG",
+      "folder": "PG",
+      "label": "🇵🇬 Папуа - Новая Гвинея",
+      "languages": [
+        "tpi",
+        "en",
+        "ho"
+      ],
+      "name_locales": {
+        "faker": [
+          "en_GB"
+        ],
+        "mimesis": [
+          "en-gb"
+        ]
+      },
+      "source": "generated_localized",
+      "first_names_per_gender": 100,
+      "last_names_per_gender": 100,
+      "bios_per_gender": 12,
+      "username_templates_per_gender": 12
+    },
+    {
+      "iso_code": "PY",
+      "folder": "PY",
+      "label": "🇵🇾 Парагвай",
+      "languages": [
+        "gn",
+        "es"
+      ],
+      "name_locales": {
+        "faker": [
+          "es"
+        ],
+        "mimesis": [
+          "es"
+        ]
+      },
+      "source": "generated_localized",
+      "first_names_per_gender": 100,
+      "last_names_per_gender": 100,
+      "bios_per_gender": 12,
+      "username_templates_per_gender": 12
+    },
+    {
+      "iso_code": "PE",
+      "folder": "PE",
+      "label": "🇵🇪 Перу",
+      "languages": [
+        "es",
+        "qu"
+      ],
+      "name_locales": {
+        "faker": [
+          "es"
+        ],
+        "mimesis": [
+          "es"
+        ]
+      },
+      "source": "generated_localized",
+      "first_names_per_gender": 100,
+      "last_names_per_gender": 100,
+      "bios_per_gender": 12,
+      "username_templates_per_gender": 12
+    },
+    {
+      "iso_code": "PL",
+      "folder": "Poland",
+      "label": "🇵🇱 Польша",
+      "languages": [
+        "pl",
+        "de",
+        "csb",
+        "lt",
+        "en"
+      ],
+      "name_locales": {
+        "faker": [
+          "pl_PL",
+          "de_DE",
+          "lt_LT",
+          "en_GB"
+        ],
+        "mimesis": [
+          "pl",
+          "de",
+          "en-gb"
+        ]
+      },
+      "source": "preserved_curated",
+      "first_names_per_gender": 100,
+      "last_names_per_gender": 100,
+      "bios_per_gender": 12,
+      "username_templates_per_gender": 12
+    },
+    {
+      "iso_code": "PT",
+      "folder": "PT",
+      "label": "🇵🇹 Португалия",
+      "languages": [
+        "pt",
+        "en",
+        "fr",
+        "es"
+      ],
+      "name_locales": {
+        "faker": [
+          "pt_PT",
+          "en_GB",
+          "fr_FR",
+          "es"
+        ],
+        "mimesis": [
+          "pt",
+          "en-gb",
+          "fr",
+          "es"
+        ]
+      },
+      "source": "generated_localized",
+      "first_names_per_gender": 100,
+      "last_names_per_gender": 100,
+      "bios_per_gender": 12,
+      "username_templates_per_gender": 12
+    },
+    {
+      "iso_code": "PR",
+      "folder": "PR",
+      "label": "🇵🇷 Пуэрто-Рико",
+      "languages": [
+        "es",
+        "en"
+      ],
+      "name_locales": {
+        "faker": [
+          "es",
+          "en_GB"
+        ],
+        "mimesis": [
+          "es",
+          "en-gb"
+        ]
+      },
+      "source": "generated_localized",
+      "first_names_per_gender": 100,
+      "last_names_per_gender": 100,
+      "bios_per_gender": 12,
+      "username_templates_per_gender": 12
+    },
+    {
+      "iso_code": "RE",
+      "folder": "RE",
+      "label": "🇷🇪 Реюньон",
+      "languages": [
+        "fr",
+        "rcf",
+        "ta"
+      ],
+      "name_locales": {
+        "faker": [
+          "fr_FR",
+          "ta_IN"
+        ],
+        "mimesis": [
+          "fr"
+        ]
+      },
+      "source": "generated_localized",
+      "first_names_per_gender": 100,
+      "last_names_per_gender": 100,
+      "bios_per_gender": 12,
+      "username_templates_per_gender": 12
+    },
+    {
+      "iso_code": "RU",
+      "folder": "Russia",
+      "label": "🇷🇺 Россия",
+      "languages": [
+        "ru",
+        "tt",
+        "ba",
+        "ce",
+        "av"
+      ],
+      "name_locales": {
+        "faker": [
+          "ru_RU"
+        ],
+        "mimesis": [
+          "ru"
+        ]
+      },
+      "source": "preserved_curated",
+      "first_names_per_gender": 100,
+      "last_names_per_gender": 100,
+      "bios_per_gender": 12,
+      "username_templates_per_gender": 12
+    },
+    {
+      "iso_code": "RW",
+      "folder": "RW",
+      "label": "🇷🇼 Руанда",
+      "languages": [
+        "rw",
+        "en",
+        "fr"
+      ],
+      "name_locales": {
+        "faker": [
+          "sw",
+          "en_GB",
+          "fr_FR"
+        ],
+        "mimesis": [
+          "en-gb",
+          "fr"
+        ]
+      },
+      "source": "generated_localized",
+      "first_names_per_gender": 100,
+      "last_names_per_gender": 100,
+      "bios_per_gender": 12,
+      "username_templates_per_gender": 12
+    },
+    {
+      "iso_code": "RO",
+      "folder": "RO",
+      "label": "🇷🇴 Румыния",
+      "languages": [
+        "ro",
+        "en",
+        "fr",
+        "es",
+        "hu"
+      ],
+      "name_locales": {
+        "faker": [
+          "ro_RO",
+          "en_GB",
+          "fr_FR",
+          "es",
+          "hu_HU"
+        ],
+        "mimesis": [
+          "en-gb",
+          "fr",
+          "es",
+          "hu"
+        ]
+      },
+      "source": "generated_localized",
+      "first_names_per_gender": 100,
+      "last_names_per_gender": 100,
+      "bios_per_gender": 12,
+      "username_templates_per_gender": 12
+    },
+    {
+      "iso_code": "SV",
+      "folder": "SV",
+      "label": "🇸🇻 Сальвадор",
+      "languages": [
+        "es"
+      ],
+      "name_locales": {
+        "faker": [
+          "es"
+        ],
+        "mimesis": [
+          "es"
+        ]
+      },
+      "source": "generated_localized",
+      "first_names_per_gender": 100,
+      "last_names_per_gender": 100,
+      "bios_per_gender": 12,
+      "username_templates_per_gender": 12
+    },
+    {
+      "iso_code": "WS",
+      "folder": "WS",
+      "label": "🇼🇸 Самоа",
+      "languages": [
+        "sm",
+        "en"
+      ],
+      "name_locales": {
+        "faker": [
+          "en_GB"
+        ],
+        "mimesis": [
+          "en-gb"
+        ]
+      },
+      "source": "generated_localized",
+      "first_names_per_gender": 100,
+      "last_names_per_gender": 100,
+      "bios_per_gender": 12,
+      "username_templates_per_gender": 12
+    },
+    {
+      "iso_code": "SM",
+      "folder": "SM",
+      "label": "🇸🇲 Сан-Марино",
+      "languages": [
+        "it"
+      ],
+      "name_locales": {
+        "faker": [
+          "it_IT"
+        ],
+        "mimesis": [
+          "it"
+        ]
+      },
+      "source": "generated_localized",
+      "first_names_per_gender": 100,
+      "last_names_per_gender": 100,
+      "bios_per_gender": 12,
+      "username_templates_per_gender": 12
+    },
+    {
+      "iso_code": "ST",
+      "folder": "ST",
+      "label": "🇸🇹 Сан-Томе и Принсипи",
+      "languages": [
+        "pt",
+        "fr"
+      ],
+      "name_locales": {
+        "faker": [
+          "pt_PT",
+          "fr_FR"
+        ],
+        "mimesis": [
+          "pt",
+          "fr"
+        ]
+      },
+      "source": "generated_localized",
+      "first_names_per_gender": 100,
+      "last_names_per_gender": 100,
+      "bios_per_gender": 12,
+      "username_templates_per_gender": 12
+    },
+    {
+      "iso_code": "SA",
+      "folder": "SA",
+      "label": "🇸🇦 Саудовская Аравия",
+      "languages": [
+        "ar"
+      ],
+      "name_locales": {
+        "faker": [
+          "ar_SA",
+          "ar_AA"
+        ],
+        "mimesis": [
+          "ar-sa",
+          "ar-ae"
+        ]
+      },
+      "source": "generated_localized",
+      "first_names_per_gender": 100,
+      "last_names_per_gender": 100,
+      "bios_per_gender": 12,
+      "username_templates_per_gender": 12
+    },
+    {
+      "iso_code": "SZ",
+      "folder": "SZ",
+      "label": "🇸🇿 Свазиленд",
+      "languages": [
+        "en",
+        "ss",
+        "zu"
+      ],
+      "name_locales": {
+        "faker": [
+          "en_GB",
+          "zu_ZA"
+        ],
+        "mimesis": [
+          "en-gb"
+        ]
+      },
+      "source": "generated_localized",
+      "first_names_per_gender": 100,
+      "last_names_per_gender": 100,
+      "bios_per_gender": 12,
+      "username_templates_per_gender": 12
+    },
+    {
+      "iso_code": "KP",
+      "folder": "KP",
+      "label": "🇰🇵 Северная Корея",
+      "languages": [
+        "ko"
+      ],
+      "name_locales": {
+        "faker": [
+          "ko_KR"
+        ],
+        "mimesis": [
+          "ko"
+        ]
+      },
+      "source": "generated_localized",
+      "first_names_per_gender": 100,
+      "last_names_per_gender": 100,
+      "bios_per_gender": 12,
+      "username_templates_per_gender": 12
+    },
+    {
+      "iso_code": "MP",
+      "folder": "MP",
+      "label": "🇲🇵 Северные Марианские острова",
+      "languages": [
+        "en",
+        "ch"
+      ],
+      "name_locales": {
+        "faker": [
+          "en_GB"
+        ],
+        "mimesis": [
+          "en-gb"
+        ]
+      },
+      "source": "generated_localized",
+      "first_names_per_gender": 100,
+      "last_names_per_gender": 100,
+      "bios_per_gender": 12,
+      "username_templates_per_gender": 12
+    },
+    {
+      "iso_code": "SC",
+      "folder": "SC",
+      "label": "🇸🇨 Сейшельские Острова",
+      "languages": [
+        "fr",
+        "en",
+        "crs"
+      ],
+      "name_locales": {
+        "faker": [
+          "fr_FR",
+          "en_GB"
+        ],
+        "mimesis": [
+          "fr",
+          "en-gb"
+        ]
+      },
+      "source": "generated_localized",
+      "first_names_per_gender": 100,
+      "last_names_per_gender": 100,
+      "bios_per_gender": 12,
+      "username_templates_per_gender": 12
+    },
+    {
+      "iso_code": "BL",
+      "folder": "BL",
+      "label": "🇧🇱 Сен-Бартелеми",
+      "languages": [
+        "fr"
+      ],
+      "name_locales": {
+        "faker": [
+          "fr_FR"
+        ],
+        "mimesis": [
+          "fr"
+        ]
+      },
+      "source": "generated_localized",
+      "first_names_per_gender": 100,
+      "last_names_per_gender": 100,
+      "bios_per_gender": 12,
+      "username_templates_per_gender": 12
+    },
+    {
+      "iso_code": "MF",
+      "folder": "MF",
+      "label": "🇲🇫 Сен-Мартен",
+      "languages": [
+        "fr"
+      ],
+      "name_locales": {
+        "faker": [
+          "fr_FR"
+        ],
+        "mimesis": [
+          "fr"
+        ]
+      },
+      "source": "generated_localized",
+      "first_names_per_gender": 100,
+      "last_names_per_gender": 100,
+      "bios_per_gender": 12,
+      "username_templates_per_gender": 12
+    },
+    {
+      "iso_code": "PM",
+      "folder": "PM",
+      "label": "🇵🇲 Сен-Пьер и Микелон",
+      "languages": [
+        "fr"
+      ],
+      "name_locales": {
+        "faker": [
+          "fr_FR"
+        ],
+        "mimesis": [
+          "fr"
+        ]
+      },
+      "source": "generated_localized",
+      "first_names_per_gender": 100,
+      "last_names_per_gender": 100,
+      "bios_per_gender": 12,
+      "username_templates_per_gender": 12
+    },
+    {
+      "iso_code": "SN",
+      "folder": "SN",
+      "label": "🇸🇳 Сенегал",
+      "languages": [
+        "wo",
+        "fr",
+        "ff",
+        "srr",
+        "dyo"
+      ],
+      "name_locales": {
+        "faker": [
+          "fr_FR"
+        ],
+        "mimesis": [
+          "fr"
+        ]
+      },
+      "source": "generated_localized",
+      "first_names_per_gender": 100,
+      "last_names_per_gender": 100,
+      "bios_per_gender": 12,
+      "username_templates_per_gender": 12
+    },
+    {
+      "iso_code": "VC",
+      "folder": "VC",
+      "label": "🇻🇨 Сент-Винсент и Гренадины",
+      "languages": [
+        "en"
+      ],
+      "name_locales": {
+        "faker": [
+          "en_GB"
+        ],
+        "mimesis": [
+          "en-gb"
+        ]
+      },
+      "source": "generated_localized",
+      "first_names_per_gender": 100,
+      "last_names_per_gender": 100,
+      "bios_per_gender": 12,
+      "username_templates_per_gender": 12
+    },
+    {
+      "iso_code": "KN",
+      "folder": "KN",
+      "label": "🇰🇳 Сент-Китс и Невис",
+      "languages": [
+        "en"
+      ],
+      "name_locales": {
+        "faker": [
+          "en_GB"
+        ],
+        "mimesis": [
+          "en-gb"
+        ]
+      },
+      "source": "generated_localized",
+      "first_names_per_gender": 100,
+      "last_names_per_gender": 100,
+      "bios_per_gender": 12,
+      "username_templates_per_gender": 12
+    },
+    {
+      "iso_code": "LC",
+      "folder": "LC",
+      "label": "🇱🇨 Сент-Люсия",
+      "languages": [
+        "en"
+      ],
+      "name_locales": {
+        "faker": [
+          "en_GB"
+        ],
+        "mimesis": [
+          "en-gb"
+        ]
+      },
+      "source": "generated_localized",
+      "first_names_per_gender": 100,
+      "last_names_per_gender": 100,
+      "bios_per_gender": 12,
+      "username_templates_per_gender": 12
+    },
+    {
+      "iso_code": "RS",
+      "folder": "RS",
+      "label": "🇷🇸 Сербия",
+      "languages": [
+        "sr",
+        "hu",
+        "ro",
+        "hr",
+        "sk"
+      ],
+      "name_locales": {
+        "faker": [
+          "sr_BA",
+          "hu_HU",
+          "ro_RO",
+          "hr_HR",
+          "sk_SK"
+        ],
+        "mimesis": [
+          "hu",
+          "hr",
+          "sk"
+        ]
+      },
+      "source": "generated_localized",
+      "first_names_per_gender": 100,
+      "last_names_per_gender": 100,
+      "bios_per_gender": 12,
+      "username_templates_per_gender": 12
+    },
+    {
+      "iso_code": "SG",
+      "folder": "SG",
+      "label": "🇸🇬 Сингапур",
+      "languages": [
+        "en",
+        "zh",
+        "ms",
+        "ta"
+      ],
+      "name_locales": {
+        "faker": [
+          "en_GB",
+          "zh_CN",
+          "id_ID",
+          "ta_IN"
+        ],
+        "mimesis": [
+          "en-gb",
+          "zh"
+        ]
+      },
+      "source": "generated_localized",
+      "first_names_per_gender": 100,
+      "last_names_per_gender": 100,
+      "bios_per_gender": 12,
+      "username_templates_per_gender": 12
+    },
+    {
+      "iso_code": "SX",
+      "folder": "SX",
+      "label": "🇸🇽 Синт-Мартен",
+      "languages": [
+        "en",
+        "nl",
+        "es",
+        "vic"
+      ],
+      "name_locales": {
+        "faker": [
+          "en_GB",
+          "nl_NL",
+          "es"
+        ],
+        "mimesis": [
+          "en-gb",
+          "nl",
+          "es"
+        ]
+      },
+      "source": "generated_localized",
+      "first_names_per_gender": 100,
+      "last_names_per_gender": 100,
+      "bios_per_gender": 12,
+      "username_templates_per_gender": 12
+    },
+    {
+      "iso_code": "SY",
+      "folder": "SY",
+      "label": "🇸🇾 Сирия",
+      "languages": [
+        "ar",
+        "apc",
+        "ku",
+        "fr"
+      ],
+      "name_locales": {
+        "faker": [
+          "ar_AA",
+          "fr_FR"
+        ],
+        "mimesis": [
+          "ar-sy",
+          "ar-ae",
+          "fr"
+        ]
+      },
+      "source": "generated_localized",
+      "first_names_per_gender": 100,
+      "last_names_per_gender": 100,
+      "bios_per_gender": 12,
+      "username_templates_per_gender": 12
+    },
+    {
+      "iso_code": "SK",
+      "folder": "SK",
+      "label": "🇸🇰 Словакия",
+      "languages": [
+        "sk",
+        "cs",
+        "en",
+        "de",
+        "hu"
+      ],
+      "name_locales": {
+        "faker": [
+          "sk_SK",
+          "cs_CZ",
+          "en_GB",
+          "de_DE",
+          "hu_HU"
+        ],
+        "mimesis": [
+          "sk",
+          "cs",
+          "en-gb",
+          "de",
+          "hu"
+        ]
+      },
+      "source": "generated_localized",
+      "first_names_per_gender": 100,
+      "last_names_per_gender": 100,
+      "bios_per_gender": 12,
+      "username_templates_per_gender": 12
+    },
+    {
+      "iso_code": "SI",
+      "folder": "SI",
+      "label": "🇸🇮 Словения",
+      "languages": [
+        "sl",
+        "vec",
+        "hr",
+        "en",
+        "de"
+      ],
+      "name_locales": {
+        "faker": [
+          "sl_SI",
+          "hr_HR",
+          "en_GB",
+          "de_DE"
+        ],
+        "mimesis": [
+          "hr",
+          "en-gb",
+          "de"
+        ]
+      },
+      "source": "generated_localized",
+      "first_names_per_gender": 100,
+      "last_names_per_gender": 100,
+      "bios_per_gender": 12,
+      "username_templates_per_gender": 12
+    },
+    {
+      "iso_code": "SB",
+      "folder": "SB",
+      "label": "🇸🇧 Соломоновы острова",
+      "languages": [
+        "en",
+        "pis"
+      ],
+      "name_locales": {
+        "faker": [
+          "en_GB"
+        ],
+        "mimesis": [
+          "en-gb"
+        ]
+      },
+      "source": "generated_localized",
+      "first_names_per_gender": 100,
+      "last_names_per_gender": 100,
+      "bios_per_gender": 12,
+      "username_templates_per_gender": 12
+    },
+    {
+      "iso_code": "SO",
+      "folder": "SO",
+      "label": "🇸🇴 Сомали",
+      "languages": [
+        "so",
+        "ar"
+      ],
+      "name_locales": {
+        "faker": [
+          "sw",
+          "ar_AA"
+        ],
+        "mimesis": [
+          "ar-ae"
+        ]
+      },
+      "source": "generated_localized",
+      "first_names_per_gender": 100,
+      "last_names_per_gender": 100,
+      "bios_per_gender": 12,
+      "username_templates_per_gender": 12
+    },
+    {
+      "iso_code": "SD",
+      "folder": "SD",
+      "label": "🇸🇩 Судан",
+      "languages": [
+        "ar",
+        "en",
+        "apd",
+        "bej"
+      ],
+      "name_locales": {
+        "faker": [
+          "ar_AA",
+          "en_GB"
+        ],
+        "mimesis": [
+          "ar-ae",
+          "en-gb"
+        ]
+      },
+      "source": "generated_localized",
+      "first_names_per_gender": 100,
+      "last_names_per_gender": 100,
+      "bios_per_gender": 12,
+      "username_templates_per_gender": 12
+    },
+    {
+      "iso_code": "SR",
+      "folder": "SR",
+      "label": "🇸🇷 Суринам",
+      "languages": [
+        "nl",
+        "srn"
+      ],
+      "name_locales": {
+        "faker": [
+          "nl_NL"
+        ],
+        "mimesis": [
+          "nl"
+        ]
+      },
+      "source": "generated_localized",
+      "first_names_per_gender": 100,
+      "last_names_per_gender": 100,
+      "bios_per_gender": 12,
+      "username_templates_per_gender": 12
+    },
+    {
+      "iso_code": "US",
+      "folder": "USA",
+      "label": "🇺🇸 США",
+      "languages": [
+        "en",
+        "es",
+        "haw"
+      ],
+      "name_locales": {
+        "faker": [
+          "en_US",
+          "en_GB",
+          "es"
+        ],
+        "mimesis": [
+          "en-gb",
+          "es"
+        ]
+      },
+      "source": "preserved_curated",
+      "first_names_per_gender": 100,
+      "last_names_per_gender": 100,
+      "bios_per_gender": 12,
+      "username_templates_per_gender": 12
+    },
+    {
+      "iso_code": "SL",
+      "folder": "SL",
+      "label": "🇸🇱 Сьерра-Леоне",
+      "languages": [
+        "en",
+        "kri",
+        "men",
+        "tem"
+      ],
+      "name_locales": {
+        "faker": [
+          "en_GB"
+        ],
+        "mimesis": [
+          "en-gb"
+        ]
+      },
+      "source": "generated_localized",
+      "first_names_per_gender": 100,
+      "last_names_per_gender": 100,
+      "bios_per_gender": 12,
+      "username_templates_per_gender": 12
+    },
+    {
+      "iso_code": "TJ",
+      "folder": "TJ",
+      "label": "🇹🇯 Таджикистан",
+      "languages": [
+        "tg",
+        "ru"
+      ],
+      "name_locales": {
+        "faker": [
+          "uz_UZ",
+          "ru_RU"
+        ],
+        "mimesis": [
+          "ru"
+        ]
+      },
+      "source": "generated_localized",
+      "first_names_per_gender": 100,
+      "last_names_per_gender": 100,
+      "bios_per_gender": 12,
+      "username_templates_per_gender": 12
+    },
+    {
+      "iso_code": "TH",
+      "folder": "TH",
+      "label": "🇹🇭 Таиланд",
+      "languages": [
+        "th",
+        "en",
+        "tts",
+        "nod",
+        "sou"
+      ],
+      "name_locales": {
+        "faker": [
+          "en_TH",
+          "th_TH",
+          "en_GB"
+        ],
+        "mimesis": [
+          "en-gb"
+        ]
+      },
+      "source": "generated_localized",
+      "first_names_per_gender": 100,
+      "last_names_per_gender": 100,
+      "bios_per_gender": 12,
+      "username_templates_per_gender": 12
+    },
+    {
+      "iso_code": "TW",
+      "folder": "TW",
+      "label": "🇹🇼 Тайвань",
+      "languages": [
+        "zh",
+        "nan",
+        "hak"
+      ],
+      "name_locales": {
+        "faker": [
+          "zh_TW",
+          "zh_CN"
+        ],
+        "mimesis": [
+          "zh"
+        ]
+      },
+      "source": "generated_localized",
+      "first_names_per_gender": 100,
+      "last_names_per_gender": 100,
+      "bios_per_gender": 12,
+      "username_templates_per_gender": 12
+    },
+    {
+      "iso_code": "TZ",
+      "folder": "TZ",
+      "label": "🇹🇿 Танзания",
+      "languages": [
+        "sw",
+        "en",
+        "suk"
+      ],
+      "name_locales": {
+        "faker": [
+          "sw",
+          "en_GB"
+        ],
+        "mimesis": [
+          "en-gb"
+        ]
+      },
+      "source": "generated_localized",
+      "first_names_per_gender": 100,
+      "last_names_per_gender": 100,
+      "bios_per_gender": 12,
+      "username_templates_per_gender": 12
+    },
+    {
+      "iso_code": "TC",
+      "folder": "TC",
+      "label": "🇹🇨 Теркс и Кайкос",
+      "languages": [
+        "en"
+      ],
+      "name_locales": {
+        "faker": [
+          "en_GB"
+        ],
+        "mimesis": [
+          "en-gb"
+        ]
+      },
+      "source": "generated_localized",
+      "first_names_per_gender": 100,
+      "last_names_per_gender": 100,
+      "bios_per_gender": 12,
+      "username_templates_per_gender": 12
+    },
+    {
+      "iso_code": "TG",
+      "folder": "TG",
+      "label": "🇹🇬 Того",
+      "languages": [
+        "fr",
+        "ee"
+      ],
+      "name_locales": {
+        "faker": [
+          "fr_FR"
+        ],
+        "mimesis": [
+          "fr"
+        ]
+      },
+      "source": "generated_localized",
+      "first_names_per_gender": 100,
+      "last_names_per_gender": 100,
+      "bios_per_gender": 12,
+      "username_templates_per_gender": 12
+    },
+    {
+      "iso_code": "TK",
+      "folder": "TK",
+      "label": "🇹🇰 Токелау",
+      "languages": [
+        "tkl",
+        "en",
+        "sm"
+      ],
+      "name_locales": {
+        "faker": [
+          "en_GB"
+        ],
+        "mimesis": [
+          "en-gb"
+        ]
+      },
+      "source": "generated_localized",
+      "first_names_per_gender": 100,
+      "last_names_per_gender": 100,
+      "bios_per_gender": 12,
+      "username_templates_per_gender": 12
+    },
+    {
+      "iso_code": "TO",
+      "folder": "TO",
+      "label": "🇹🇴 Тонга",
+      "languages": [
+        "to",
+        "en"
+      ],
+      "name_locales": {
+        "faker": [
+          "en_GB"
+        ],
+        "mimesis": [
+          "en-gb"
+        ]
+      },
+      "source": "generated_localized",
+      "first_names_per_gender": 100,
+      "last_names_per_gender": 100,
+      "bios_per_gender": 12,
+      "username_templates_per_gender": 12
+    },
+    {
+      "iso_code": "TT",
+      "folder": "TT",
+      "label": "🇹🇹 Тринидад и Тобаго",
+      "languages": [
+        "en"
+      ],
+      "name_locales": {
+        "faker": [
+          "en_GB"
+        ],
+        "mimesis": [
+          "en-gb"
+        ]
+      },
+      "source": "generated_localized",
+      "first_names_per_gender": 100,
+      "last_names_per_gender": 100,
+      "bios_per_gender": 12,
+      "username_templates_per_gender": 12
+    },
+    {
+      "iso_code": "TA",
+      "folder": "TA",
+      "label": "🇹🇦 Тристан-да-Кунья",
+      "languages": [
+        "en"
+      ],
+      "name_locales": {
+        "faker": [
+          "en_GB"
+        ],
+        "mimesis": [
+          "en-gb"
+        ]
+      },
+      "source": "generated_localized",
+      "first_names_per_gender": 100,
+      "last_names_per_gender": 100,
+      "bios_per_gender": 12,
+      "username_templates_per_gender": 12
+    },
+    {
+      "iso_code": "TV",
+      "folder": "TV",
+      "label": "🇹🇻 Тувалу",
+      "languages": [
+        "tvl",
+        "en"
+      ],
+      "name_locales": {
+        "faker": [
+          "en_GB"
+        ],
+        "mimesis": [
+          "en-gb"
+        ]
+      },
+      "source": "generated_localized",
+      "first_names_per_gender": 100,
+      "last_names_per_gender": 100,
+      "bios_per_gender": 12,
+      "username_templates_per_gender": 12
+    },
+    {
+      "iso_code": "TN",
+      "folder": "TN",
+      "label": "🇹🇳 Тунис",
+      "languages": [
+        "ar",
+        "fr",
+        "aeb"
+      ],
+      "name_locales": {
+        "faker": [
+          "ar_AA",
+          "fr_FR"
+        ],
+        "mimesis": [
+          "ar-tn",
+          "ar-ae",
+          "fr"
+        ]
+      },
+      "source": "generated_localized",
+      "first_names_per_gender": 100,
+      "last_names_per_gender": 100,
+      "bios_per_gender": 12,
+      "username_templates_per_gender": 12
+    },
+    {
+      "iso_code": "TM",
+      "folder": "TM",
+      "label": "🇹🇲 Туркменистан",
+      "languages": [
+        "tk",
+        "ru",
+        "uz"
+      ],
+      "name_locales": {
+        "faker": [
+          "uz_UZ",
+          "ru_RU"
+        ],
+        "mimesis": [
+          "ru"
+        ]
+      },
+      "source": "generated_localized",
+      "first_names_per_gender": 100,
+      "last_names_per_gender": 100,
+      "bios_per_gender": 12,
+      "username_templates_per_gender": 12
+    },
+    {
+      "iso_code": "TR",
+      "folder": "TR",
+      "label": "🇹🇷 Турция",
+      "languages": [
+        "tr",
+        "en",
+        "ku",
+        "apc"
+      ],
+      "name_locales": {
+        "faker": [
+          "tr_TR",
+          "en_GB"
+        ],
+        "mimesis": [
+          "tr",
+          "en-gb"
+        ]
+      },
+      "source": "generated_localized",
+      "first_names_per_gender": 100,
+      "last_names_per_gender": 100,
+      "bios_per_gender": 12,
+      "username_templates_per_gender": 12
+    },
+    {
+      "iso_code": "UG",
+      "folder": "UG",
+      "label": "🇺🇬 Уганда",
+      "languages": [
+        "sw",
+        "en",
+        "lg",
+        "nyn",
+        "cgg"
+      ],
+      "name_locales": {
+        "faker": [
+          "sw",
+          "en_GB"
+        ],
+        "mimesis": [
+          "en-gb"
+        ]
+      },
+      "source": "generated_localized",
+      "first_names_per_gender": 100,
+      "last_names_per_gender": 100,
+      "bios_per_gender": 12,
+      "username_templates_per_gender": 12
+    },
+    {
+      "iso_code": "UZ",
+      "folder": "UZ",
+      "label": "🇺🇿 Узбекистан",
+      "languages": [
+        "uz",
+        "ru"
+      ],
+      "name_locales": {
+        "faker": [
+          "uz_UZ",
+          "ru_RU"
+        ],
+        "mimesis": [
+          "ru"
+        ]
+      },
+      "source": "generated_localized",
+      "first_names_per_gender": 100,
+      "last_names_per_gender": 100,
+      "bios_per_gender": 12,
+      "username_templates_per_gender": 12
+    },
+    {
+      "iso_code": "UA",
+      "folder": "Ukraine",
+      "label": "🇺🇦 Украина",
+      "languages": [
+        "uk",
+        "ru"
+      ],
+      "name_locales": {
+        "faker": [
+          "uk_UA",
+          "ru_RU"
+        ],
+        "mimesis": [
+          "uk",
+          "ru"
+        ]
+      },
+      "source": "preserved_curated",
+      "first_names_per_gender": 100,
+      "last_names_per_gender": 100,
+      "bios_per_gender": 12,
+      "username_templates_per_gender": 12
+    },
+    {
+      "iso_code": "WF",
+      "folder": "WF",
+      "label": "🇼🇫 Уоллис и Футуна",
+      "languages": [
+        "fr",
+        "wls",
+        "fud"
+      ],
+      "name_locales": {
+        "faker": [
+          "fr_FR"
+        ],
+        "mimesis": [
+          "fr"
+        ]
+      },
+      "source": "generated_localized",
+      "first_names_per_gender": 100,
+      "last_names_per_gender": 100,
+      "bios_per_gender": 12,
+      "username_templates_per_gender": 12
+    },
+    {
+      "iso_code": "UY",
+      "folder": "UY",
+      "label": "🇺🇾 Уругвай",
+      "languages": [
+        "es"
+      ],
+      "name_locales": {
+        "faker": [
+          "es"
+        ],
+        "mimesis": [
+          "es"
+        ]
+      },
+      "source": "generated_localized",
+      "first_names_per_gender": 100,
+      "last_names_per_gender": 100,
+      "bios_per_gender": 12,
+      "username_templates_per_gender": 12
+    },
+    {
+      "iso_code": "FO",
+      "folder": "FO",
+      "label": "🇫🇴 Фарерские острова",
+      "languages": [
+        "fo"
+      ],
+      "name_locales": {
+        "faker": [
+          "da_DK"
+        ],
+        "mimesis": [
+          "da"
+        ]
+      },
+      "source": "generated_localized",
+      "first_names_per_gender": 100,
+      "last_names_per_gender": 100,
+      "bios_per_gender": 12,
+      "username_templates_per_gender": 12
+    },
+    {
+      "iso_code": "FJ",
+      "folder": "FJ",
+      "label": "🇫🇯 Фиджи",
+      "languages": [
+        "en",
+        "hif",
+        "fj",
+        "hi"
+      ],
+      "name_locales": {
+        "faker": [
+          "en_GB",
+          "hi_IN"
+        ],
+        "mimesis": [
+          "en-gb"
+        ]
+      },
+      "source": "generated_localized",
+      "first_names_per_gender": 100,
+      "last_names_per_gender": 100,
+      "bios_per_gender": 12,
+      "username_templates_per_gender": 12
+    },
+    {
+      "iso_code": "PH",
+      "folder": "PH",
+      "label": "🇵🇭 Филиппины",
+      "languages": [
+        "en",
+        "fil",
+        "ceb",
+        "ilo",
+        "hil"
+      ],
+      "name_locales": {
+        "faker": [
+          "en_PH",
+          "fil_PH",
+          "en_GB"
+        ],
+        "mimesis": [
+          "en-gb"
+        ]
+      },
+      "source": "generated_localized",
+      "first_names_per_gender": 100,
+      "last_names_per_gender": 100,
+      "bios_per_gender": 12,
+      "username_templates_per_gender": 12
+    },
+    {
+      "iso_code": "FI",
+      "folder": "FI",
+      "label": "🇫🇮 Финляндия",
+      "languages": [
+        "fi",
+        "sv",
+        "sms",
+        "en",
+        "de"
+      ],
+      "name_locales": {
+        "faker": [
+          "fi_FI",
+          "sv_SE",
+          "en_GB",
+          "de_DE"
+        ],
+        "mimesis": [
+          "fi",
+          "sv",
+          "en-gb",
+          "de"
+        ]
+      },
+      "source": "generated_localized",
+      "first_names_per_gender": 100,
+      "last_names_per_gender": 100,
+      "bios_per_gender": 12,
+      "username_templates_per_gender": 12
+    },
+    {
+      "iso_code": "FK",
+      "folder": "FK",
+      "label": "🇫🇰 Фолклендские острова",
+      "languages": [
+        "en"
+      ],
+      "name_locales": {
+        "faker": [
+          "en_GB"
+        ],
+        "mimesis": [
+          "en-gb"
+        ]
+      },
+      "source": "generated_localized",
+      "first_names_per_gender": 100,
+      "last_names_per_gender": 100,
+      "bios_per_gender": 12,
+      "username_templates_per_gender": 12
+    },
+    {
+      "iso_code": "FR",
+      "folder": "FR",
+      "label": "🇫🇷 Франция",
+      "languages": [
+        "fr",
+        "en",
+        "es",
+        "de"
+      ],
+      "name_locales": {
+        "faker": [
+          "fr_FR",
+          "en_GB",
+          "es",
+          "de_DE"
+        ],
+        "mimesis": [
+          "fr",
+          "en-gb",
+          "es",
+          "de"
+        ]
+      },
+      "source": "generated_localized",
+      "first_names_per_gender": 100,
+      "last_names_per_gender": 100,
+      "bios_per_gender": 12,
+      "username_templates_per_gender": 12
+    },
+    {
+      "iso_code": "GF",
+      "folder": "GF",
+      "label": "🇬🇫 Французская Гвинея",
+      "languages": [
+        "fr",
+        "gcr"
+      ],
+      "name_locales": {
+        "faker": [
+          "fr_FR"
+        ],
+        "mimesis": [
+          "fr"
+        ]
+      },
+      "source": "generated_localized",
+      "first_names_per_gender": 100,
+      "last_names_per_gender": 100,
+      "bios_per_gender": 12,
+      "username_templates_per_gender": 12
+    },
+    {
+      "iso_code": "PF",
+      "folder": "PF",
+      "label": "🇵🇫 Французская Полинезия",
+      "languages": [
+        "fr",
+        "ty",
+        "zh"
+      ],
+      "name_locales": {
+        "faker": [
+          "fr_FR",
+          "zh_CN"
+        ],
+        "mimesis": [
+          "fr",
+          "zh"
+        ]
+      },
+      "source": "generated_localized",
+      "first_names_per_gender": 100,
+      "last_names_per_gender": 100,
+      "bios_per_gender": 12,
+      "username_templates_per_gender": 12
+    },
+    {
+      "iso_code": "HR",
+      "folder": "HR",
+      "label": "🇭🇷 Хорватия",
+      "languages": [
+        "hr",
+        "it",
+        "vec",
+        "en"
+      ],
+      "name_locales": {
+        "faker": [
+          "hr_HR",
+          "it_IT",
+          "en_GB"
+        ],
+        "mimesis": [
+          "hr",
+          "it",
+          "en-gb"
+        ]
+      },
+      "source": "generated_localized",
+      "first_names_per_gender": 100,
+      "last_names_per_gender": 100,
+      "bios_per_gender": 12,
+      "username_templates_per_gender": 12
+    },
+    {
+      "iso_code": "CF",
+      "folder": "CF",
+      "label": "🇨🇫 Центральноафриканская Республика",
+      "languages": [
+        "sg",
+        "fr"
+      ],
+      "name_locales": {
+        "faker": [
+          "fr_FR"
+        ],
+        "mimesis": [
+          "fr"
+        ]
+      },
+      "source": "generated_localized",
+      "first_names_per_gender": 100,
+      "last_names_per_gender": 100,
+      "bios_per_gender": 12,
+      "username_templates_per_gender": 12
+    },
+    {
+      "iso_code": "TD",
+      "folder": "TD",
+      "label": "🇹🇩 Чад",
+      "languages": [
+        "ar",
+        "fr"
+      ],
+      "name_locales": {
+        "faker": [
+          "ar_AA",
+          "fr_FR"
+        ],
+        "mimesis": [
+          "ar-ae",
+          "fr"
+        ]
+      },
+      "source": "generated_localized",
+      "first_names_per_gender": 100,
+      "last_names_per_gender": 100,
+      "bios_per_gender": 12,
+      "username_templates_per_gender": 12
+    },
+    {
+      "iso_code": "ME",
+      "folder": "ME",
+      "label": "🇲🇪 Черногория",
+      "languages": [
+        "sr",
+        "sq"
+      ],
+      "name_locales": {
+        "faker": [
+          "sr_BA",
+          "sq_AL"
+        ],
+        "mimesis": [
+          "en-gb"
+        ]
+      },
+      "source": "generated_localized",
+      "first_names_per_gender": 100,
+      "last_names_per_gender": 100,
+      "bios_per_gender": 12,
+      "username_templates_per_gender": 12
+    },
+    {
+      "iso_code": "CZ",
+      "folder": "CZ",
+      "label": "🇨🇿 Чехия",
+      "languages": [
+        "cs",
+        "en",
+        "sk",
+        "de"
+      ],
+      "name_locales": {
+        "faker": [
+          "cs_CZ",
+          "en_GB",
+          "sk_SK",
+          "de_DE"
+        ],
+        "mimesis": [
+          "cs",
+          "en-gb",
+          "sk",
+          "de"
+        ]
+      },
+      "source": "generated_localized",
+      "first_names_per_gender": 100,
+      "last_names_per_gender": 100,
+      "bios_per_gender": 12,
+      "username_templates_per_gender": 12
+    },
+    {
+      "iso_code": "CL",
+      "folder": "CL",
+      "label": "🇨🇱 Чили",
+      "languages": [
+        "es",
+        "en"
+      ],
+      "name_locales": {
+        "faker": [
+          "es_CL",
+          "es",
+          "en_GB"
+        ],
+        "mimesis": [
+          "es",
+          "en-gb"
+        ]
+      },
+      "source": "generated_localized",
+      "first_names_per_gender": 100,
+      "last_names_per_gender": 100,
+      "bios_per_gender": 12,
+      "username_templates_per_gender": 12
+    },
+    {
+      "iso_code": "CH",
+      "folder": "CH",
+      "label": "🇨🇭 Швейцария",
+      "languages": [
+        "de",
+        "gsw",
+        "fr",
+        "it",
+        "rm"
+      ],
+      "name_locales": {
+        "faker": [
+          "de_CH",
+          "fr_CH",
+          "it_CH",
+          "de_DE",
+          "fr_FR",
+          "it_IT"
+        ],
+        "mimesis": [
+          "de-ch",
+          "de",
+          "fr",
+          "it"
+        ]
+      },
+      "source": "generated_localized",
+      "first_names_per_gender": 100,
+      "last_names_per_gender": 100,
+      "bios_per_gender": 12,
+      "username_templates_per_gender": 12
+    },
+    {
+      "iso_code": "SE",
+      "folder": "SE",
+      "label": "🇸🇪 Швеция",
+      "languages": [
+        "sv",
+        "fi",
+        "en"
+      ],
+      "name_locales": {
+        "faker": [
+          "sv_SE",
+          "fi_FI",
+          "en_GB"
+        ],
+        "mimesis": [
+          "sv",
+          "fi",
+          "en-gb"
+        ]
+      },
+      "source": "generated_localized",
+      "first_names_per_gender": 100,
+      "last_names_per_gender": 100,
+      "bios_per_gender": 12,
+      "username_templates_per_gender": 12
+    },
+    {
+      "iso_code": "SJ",
+      "folder": "SJ",
+      "label": "🇸🇯 Шпицберген и Ян-Майен",
+      "languages": [
+        "nb",
+        "ru"
+      ],
+      "name_locales": {
+        "faker": [
+          "ru_RU"
+        ],
+        "mimesis": [
+          "ru"
+        ]
+      },
+      "source": "generated_localized",
+      "first_names_per_gender": 100,
+      "last_names_per_gender": 100,
+      "bios_per_gender": 12,
+      "username_templates_per_gender": 12
+    },
+    {
+      "iso_code": "LK",
+      "folder": "LK",
+      "label": "🇱🇰 Шри-Ланка",
+      "languages": [
+        "si",
+        "ta",
+        "en"
+      ],
+      "name_locales": {
+        "faker": [
+          "ta_IN",
+          "en_GB"
+        ],
+        "mimesis": [
+          "en-gb"
+        ]
+      },
+      "source": "generated_localized",
+      "first_names_per_gender": 100,
+      "last_names_per_gender": 100,
+      "bios_per_gender": 12,
+      "username_templates_per_gender": 12
+    },
+    {
+      "iso_code": "EC",
+      "folder": "EC",
+      "label": "🇪🇨 Эквадор",
+      "languages": [
+        "es",
+        "qu",
+        "qug"
+      ],
+      "name_locales": {
+        "faker": [
+          "es"
+        ],
+        "mimesis": [
+          "es"
+        ]
+      },
+      "source": "generated_localized",
+      "first_names_per_gender": 100,
+      "last_names_per_gender": 100,
+      "bios_per_gender": 12,
+      "username_templates_per_gender": 12
+    },
+    {
+      "iso_code": "GQ",
+      "folder": "GQ",
+      "label": "🇬🇶 Экваториальная Гвинея",
+      "languages": [
+        "es",
+        "fr",
+        "pt",
+        "fan",
+        "bvb"
+      ],
+      "name_locales": {
+        "faker": [
+          "es",
+          "fr_FR",
+          "pt_PT"
+        ],
+        "mimesis": [
+          "es",
+          "fr",
+          "pt"
+        ]
+      },
+      "source": "generated_localized",
+      "first_names_per_gender": 100,
+      "last_names_per_gender": 100,
+      "bios_per_gender": 12,
+      "username_templates_per_gender": 12
+    },
+    {
+      "iso_code": "ER",
+      "folder": "ER",
+      "label": "🇪🇷 Эритрея",
+      "languages": [
+        "ti",
+        "en",
+        "ar",
+        "tig"
+      ],
+      "name_locales": {
+        "faker": [
+          "am_ET",
+          "en_GB",
+          "ar_AA"
+        ],
+        "mimesis": [
+          "en-gb",
+          "ar-ae"
+        ]
+      },
+      "source": "generated_localized",
+      "first_names_per_gender": 100,
+      "last_names_per_gender": 100,
+      "bios_per_gender": 12,
+      "username_templates_per_gender": 12
+    },
+    {
+      "iso_code": "EE",
+      "folder": "EE",
+      "label": "🇪🇪 Эстония",
+      "languages": [
+        "et",
+        "ru",
+        "en",
+        "fi",
+        "vro"
+      ],
+      "name_locales": {
+        "faker": [
+          "et_EE",
+          "ru_RU",
+          "en_GB",
+          "fi_FI"
+        ],
+        "mimesis": [
+          "et",
+          "ru",
+          "en-gb",
+          "fi"
+        ]
+      },
+      "source": "generated_localized",
+      "first_names_per_gender": 100,
+      "last_names_per_gender": 100,
+      "bios_per_gender": 12,
+      "username_templates_per_gender": 12
+    },
+    {
+      "iso_code": "ET",
+      "folder": "ET",
+      "label": "🇪🇹 Эфиопия",
+      "languages": [
+        "am",
+        "en",
+        "om",
+        "so",
+        "ti"
+      ],
+      "name_locales": {
+        "faker": [
+          "am_ET",
+          "en_GB",
+          "sw"
+        ],
+        "mimesis": [
+          "en-gb"
+        ]
+      },
+      "source": "generated_localized",
+      "first_names_per_gender": 100,
+      "last_names_per_gender": 100,
+      "bios_per_gender": 12,
+      "username_templates_per_gender": 12
+    },
+    {
+      "iso_code": "ZA",
+      "folder": "ZA",
+      "label": "🇿🇦 Южная Африка",
+      "languages": [
+        "en",
+        "zu",
+        "xh",
+        "af",
+        "nso"
+      ],
+      "name_locales": {
+        "faker": [
+          "zu_ZA",
+          "en_GB"
+        ],
+        "mimesis": [
+          "en-gb"
+        ]
+      },
+      "source": "generated_localized",
+      "first_names_per_gender": 100,
+      "last_names_per_gender": 100,
+      "bios_per_gender": 12,
+      "username_templates_per_gender": 12
+    },
+    {
+      "iso_code": "KR",
+      "folder": "KR",
+      "label": "🇰🇷 Южная Корея",
+      "languages": [
+        "ko"
+      ],
+      "name_locales": {
+        "faker": [
+          "ko_KR"
+        ],
+        "mimesis": [
+          "ko"
+        ]
+      },
+      "source": "generated_localized",
+      "first_names_per_gender": 100,
+      "last_names_per_gender": 100,
+      "bios_per_gender": 12,
+      "username_templates_per_gender": 12
+    },
+    {
+      "iso_code": "SS",
+      "folder": "SS",
+      "label": "🇸🇸 Южный Судан",
+      "languages": [
+        "en",
+        "ar",
+        "nus"
+      ],
+      "name_locales": {
+        "faker": [
+          "en_GB",
+          "ar_AA"
+        ],
+        "mimesis": [
+          "en-gb",
+          "ar-ae"
+        ]
+      },
+      "source": "generated_localized",
+      "first_names_per_gender": 100,
+      "last_names_per_gender": 100,
+      "bios_per_gender": 12,
+      "username_templates_per_gender": 12
+    },
+    {
+      "iso_code": "JM",
+      "folder": "JM",
+      "label": "🇯🇲 Ямайка",
+      "languages": [
+        "en",
+        "jam"
+      ],
+      "name_locales": {
+        "faker": [
+          "en_GB"
+        ],
+        "mimesis": [
+          "en-gb"
+        ]
+      },
+      "source": "generated_localized",
+      "first_names_per_gender": 100,
+      "last_names_per_gender": 100,
+      "bios_per_gender": 12,
+      "username_templates_per_gender": 12
+    },
+    {
+      "iso_code": "JP",
+      "folder": "JP",
+      "label": "🇯🇵 Япония",
+      "languages": [
+        "ja"
+      ],
+      "name_locales": {
+        "faker": [
+          "ja_JP"
+        ],
+        "mimesis": [
+          "ja"
+        ]
+      },
+      "source": "generated_localized",
+      "first_names_per_gender": 100,
+      "last_names_per_gender": 100,
+      "bios_per_gender": 12,
+      "username_templates_per_gender": 12
+    }
+  ]
+}

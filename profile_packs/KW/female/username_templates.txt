@@ -1,0 +1,12 @@
+{first}{last}{rand2}
+{first}_{last}{rand2}
+{first}{rand4}
+{first}_{last_initial}{rand3}
+{first_initial}{last}{rand3}
+{first}.{last}{rand2}
+{first}_{rand4}
+{first}{last_initial}{rand4}
+{last}{first_initial}{rand3}
+{first}{rand2}{last_initial}
+{first_initial}_{last}{rand4}
+{first}{last}{rand3}

@@ -1,0 +1,11 @@
+Telethon==1.44.0
+PySocks==1.7.1
+python-socks[asyncio]>=2.7
+tzdata>=2025.2
+Pillow>=10.4
+phonenumbers>=9.0.37,<10
+pyzipper>=0.3.6,<1
+openpyxl>=3.1,<4
+gspread>=6.1,<7
+google-auth>=2.35,<3
+pystray>=0.19.5,<1

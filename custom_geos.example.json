@@ -1,0 +1,13 @@
+{
+  "geos": [
+    {
+      "name": "🇹🇷 Турция",
+      "folder": "Turkey",
+      "phone_prefix": "+90",
+      "iso_code": "TR",
+      "lang_code": "tr",
+      "system_lang_code": "tr-TR",
+      "timezone": "Europe/Istanbul"
+    }
+  ]
+}

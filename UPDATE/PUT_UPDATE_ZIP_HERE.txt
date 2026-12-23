@@ -1,0 +1,3 @@
+Put the Telegram Account Manager update ZIP in this folder without extracting it.
+On the next normal launch, the launcher will verify and apply the update automatically.
+After a successful update the ZIP is deleted automatically. If an update fails, the ZIP stays here for diagnosis.
